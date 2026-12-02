@@ -1,0 +1,2 @@
+FULL_RESULT {"all_pairs_equal": true, "top10_equal": true, "unique_pairs": 11950, "pair_occurrences": 46696, "missing_keys": 0, "extra_keys": 0, "different_counts": 0, "reference": "results/mapreduce_1/counts_2.csv from uploaded homework 3", "rows": 229388, "selected": 3713, "with_skills": 2743}
+MEMORY_METRICS {"label": "profile-512", "exit_code": 0, "seconds": 7.396527541999944, "cgroup_peak_bytes": 536862720, "cgroup_counter": "/sys/fs/cgroup/memory.peak", "child_maxrss_kib": 27092, "note": "cgroup includes wrapper, child, charged cache and kernel memory"}

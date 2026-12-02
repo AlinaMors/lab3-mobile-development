@@ -1,0 +1,140 @@
+{
+  "apiVersion": "batch/v1",
+  "kind": "Job",
+  "metadata": {
+    "annotations": {
+      "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"batch/v1\",\"kind\":\"Job\",\"metadata\":{\"annotations\":{},\"labels\":{\"app\":\"skills-pairs\",\"lab-run\":\"run-1201-215451-6a4e\"},\"name\":\"pairs-oom-16-1201-215451-6a4e\",\"namespace\":\"skills-lab-474321\"},\"spec\":{\"activeDeadlineSeconds\":1200,\"backoffLimit\":0,\"template\":{\"metadata\":{\"labels\":{\"app\":\"skills-pairs\",\"lab-run\":\"run-1201-215451-6a4e\"}},\"spec\":{\"containers\":[{\"command\":[\"python\",\"-m\",\"kube_lab.worker\",\"full\",\"--run-id\",\"run-1201-215451-6a4e\",\"--source\",\"/work/input.csv\",\"--out\",\"/work/run-1201-215451-6a4e/oom-16\"],\"env\":[{\"name\":\"S3_ENDPOINT\",\"value\":\"http://rustfs:9000\"}],\"envFrom\":[{\"secretRef\":{\"name\":\"lab-s3\"}}],\"image\":\"skills-pairs:run-1201-215451-6a4e\",\"imagePullPolicy\":\"Never\",\"name\":\"pairs\",\"resources\":{\"limits\":{\"cpu\":\"1000m\",\"memory\":\"16Mi\"},\"requests\":{\"cpu\":\"200m\",\"memory\":\"8Mi\"}},\"volumeMounts\":[{\"mountPath\":\"/work\",\"name\":\"work\"}]}],\"restartPolicy\":\"Never\",\"securityContext\":{\"fsGroup\":10001,\"runAsGroup\":10001,\"runAsUser\":10001},\"volumes\":[{\"name\":\"work\",\"persistentVolumeClaim\":{\"claimName\":\"work\"}}]}}}}\n"
+    },
+    "creationTimestamp": "2026-12-01T21:56:10Z",
+    "generation": 1,
+    "labels": {
+      "app": "skills-pairs",
+      "lab-run": "run-1201-215451-6a4e"
+    },
+    "name": "pairs-oom-16-1201-215451-6a4e",
+    "namespace": "skills-lab-474321",
+    "resourceVersion": "1399",
+    "uid": "e83105a8-c1a0-4bc1-8f15-d6e9fd5ca247"
+  },
+  "spec": {
+    "activeDeadlineSeconds": 1200,
+    "backoffLimit": 0,
+    "completionMode": "NonIndexed",
+    "completions": 1,
+    "manualSelector": false,
+    "parallelism": 1,
+    "podReplacementPolicy": "TerminatingOrFailed",
+    "selector": {
+      "matchLabels": {
+        "batch.kubernetes.io/controller-uid": "e83105a8-c1a0-4bc1-8f15-d6e9fd5ca247"
+      }
+    },
+    "suspend": false,
+    "template": {
+      "metadata": {
+        "labels": {
+          "app": "skills-pairs",
+          "batch.kubernetes.io/controller-uid": "e83105a8-c1a0-4bc1-8f15-d6e9fd5ca247",
+          "batch.kubernetes.io/job-name": "pairs-oom-16-1201-215451-6a4e",
+          "controller-uid": "e83105a8-c1a0-4bc1-8f15-d6e9fd5ca247",
+          "job-name": "pairs-oom-16-1201-215451-6a4e",
+          "lab-run": "run-1201-215451-6a4e"
+        }
+      },
+      "spec": {
+        "containers": [
+          {
+            "command": [
+              "python",
+              "-m",
+              "kube_lab.worker",
+              "full",
+              "--run-id",
+              "run-1201-215451-6a4e",
+              "--source",
+              "/work/input.csv",
+              "--out",
+              "/work/run-1201-215451-6a4e/oom-16"
+            ],
+            "env": [
+              {
+                "name": "S3_ENDPOINT",
+                "value": "http://rustfs:9000"
+              }
+            ],
+            "envFrom": [
+              {
+                "secretRef": {
+                  "name": "lab-s3"
+                }
+              }
+            ],
+            "image": "skills-pairs:run-1201-215451-6a4e",
+            "imagePullPolicy": "Never",
+            "name": "pairs",
+            "resources": {
+              "limits": {
+                "cpu": "1",
+                "memory": "16Mi"
+              },
+              "requests": {
+                "cpu": "200m",
+                "memory": "8Mi"
+              }
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "volumeMounts": [
+              {
+                "mountPath": "/work",
+                "name": "work"
+              }
+            ]
+          }
+        ],
+        "dnsPolicy": "ClusterFirst",
+        "restartPolicy": "Never",
+        "schedulerName": "default-scheduler",
+        "securityContext": {
+          "fsGroup": 10001,
+          "runAsGroup": 10001,
+          "runAsUser": 10001
+        },
+        "terminationGracePeriodSeconds": 30,
+        "volumes": [
+          {
+            "name": "work",
+            "persistentVolumeClaim": {
+              "claimName": "work"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "status": {
+    "conditions": [
+      {
+        "lastProbeTime": "2026-12-01T21:56:23Z",
+        "lastTransitionTime": "2026-12-01T21:56:23Z",
+        "message": "Job has reached the specified backoff limit",
+        "reason": "BackoffLimitExceeded",
+        "status": "True",
+        "type": "FailureTarget"
+      },
+      {
+        "lastProbeTime": "2026-12-01T21:56:23Z",
+        "lastTransitionTime": "2026-12-01T21:56:23Z",
+        "message": "Job has reached the specified backoff limit",
+        "reason": "BackoffLimitExceeded",
+        "status": "True",
+        "type": "Failed"
+      }
+    ],
+    "failed": 1,
+    "ready": 0,
+    "startTime": "2026-12-01T21:56:10Z",
+    "terminating": 0,
+    "uncountedTerminatedPods": {}
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "apiVersion": "batch/v1",
+  "kind": "Job",
+  "metadata": {
+    "annotations": {
+      "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"batch/v1\",\"kind\":\"Job\",\"metadata\":{\"annotations\":{},\"labels\":{\"app\":\"skills-pairs\",\"lab-run\":\"run-1201-215451-6a4e\"},\"name\":\"pairs-parallel-1201-215451-6a4e\",\"namespace\":\"skills-lab-474321\"},\"spec\":{\"activeDeadlineSeconds\":1200,\"backoffLimit\":2,\"completionMode\":\"Indexed\",\"completions\":4,\"parallelism\":2,\"template\":{\"metadata\":{\"labels\":{\"app\":\"skills-pairs\",\"lab-run\":\"run-1201-215451-6a4e\"}},\"spec\":{\"containers\":[{\"command\":[\"python\",\"-m\",\"kube_lab.measure\",\"--outdir\",\"/work/run-1201-215451-6a4e/metrics\",\"--label\",\"parallel\",\"--\",\"python\",\"-m\",\"kube_lab.worker\",\"part\",\"--run-id\",\"run-1201-215451-6a4e\",\"--source\",\"/work/input.csv\",\"--out\",\"/work/run-1201-215451-6a4e/parallel\"],\"env\":[{\"name\":\"S3_ENDPOINT\",\"value\":\"http://rustfs:9000\"},{\"name\":\"JOB_COMPLETION_INDEX\",\"valueFrom\":{\"fieldRef\":{\"fieldPath\":\"metadata.annotations['batch.kubernetes.io/job-completion-index']\"}}}],\"envFrom\":[{\"secretRef\":{\"name\":\"lab-s3\"}}],\"image\":\"skills-pairs:run-1201-215451-6a4e\",\"imagePullPolicy\":\"Never\",\"name\":\"pairs\",\"resources\":{\"limits\":{\"cpu\":\"1000m\",\"memory\":\"640Mi\"},\"requests\":{\"cpu\":\"200m\",\"memory\":\"128Mi\"}},\"volumeMounts\":[{\"mountPath\":\"/work\",\"name\":\"work\"}]}],\"restartPolicy\":\"Never\",\"securityContext\":{\"fsGroup\":10001,\"runAsGroup\":10001,\"runAsUser\":10001},\"volumes\":[{\"name\":\"work\",\"persistentVolumeClaim\":{\"claimName\":\"work\"}}]}}}}\n"
+    },
+    "creationTimestamp": "2026-12-01T21:57:40Z",
+    "generation": 1,
+    "labels": {
+      "app": "skills-pairs",
+      "lab-run": "run-1201-215451-6a4e"
+    },
+    "name": "pairs-parallel-1201-215451-6a4e",
+    "namespace": "skills-lab-474321",
+    "resourceVersion": "1589",
+    "uid": "6effb527-a866-47d3-b238-e7f121f3324e"
+  },
+  "spec": {
+    "activeDeadlineSeconds": 1200,
+    "backoffLimit": 2,
+    "completionMode": "Indexed",
+    "completions": 4,
+    "manualSelector": false,
+    "parallelism": 2,
+    "podReplacementPolicy": "TerminatingOrFailed",
+    "selector": {
+      "matchLabels": {
+        "batch.kubernetes.io/controller-uid": "6effb527-a866-47d3-b238-e7f121f3324e"
+      }
+    },
+    "suspend": false,
+    "template": {
+      "metadata": {
+        "labels": {
+          "app": "skills-pairs",
+          "batch.kubernetes.io/controller-uid": "6effb527-a866-47d3-b238-e7f121f3324e",
+          "batch.kubernetes.io/job-name": "pairs-parallel-1201-215451-6a4e",
+          "controller-uid": "6effb527-a866-47d3-b238-e7f121f3324e",
+          "job-name": "pairs-parallel-1201-215451-6a4e",
+          "lab-run": "run-1201-215451-6a4e"
+        }
+      },
+      "spec": {
+        "containers": [
+          {
+            "command": [
+              "python",
+              "-m",
+              "kube_lab.measure",
+              "--outdir",
+              "/work/run-1201-215451-6a4e/metrics",
+              "--label",
+              "parallel",
+              "--",
+              "python",
+              "-m",
+              "kube_lab.worker",
+              "part",
+              "--run-id",
+              "run-1201-215451-6a4e",
+              "--source",
+              "/work/input.csv",
+              "--out",
+              "/work/run-1201-215451-6a4e/parallel"
+            ],
+            "env": [
+              {
+                "name": "S3_ENDPOINT",
+                "value": "http://rustfs:9000"
+              },
+              {
+                "name": "JOB_COMPLETION_INDEX",
+                "valueFrom": {
+                  "fieldRef": {
+                    "apiVersion": "v1",
+                    "fieldPath": "metadata.annotations['batch.kubernetes.io/job-completion-index']"
+                  }
+                }
+              }
+            ],
+            "envFrom": [
+              {
+                "secretRef": {
+                  "name": "lab-s3"
+                }
+              }
+            ],
+            "image": "skills-pairs:run-1201-215451-6a4e",
+            "imagePullPolicy": "Never",
+            "name": "pairs",
+            "resources": {
+              "limits": {
+                "cpu": "1",
+                "memory": "640Mi"
+              },
+              "requests": {
+                "cpu": "200m",
+                "memory": "128Mi"
+              }
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "volumeMounts": [
+              {
+                "mountPath": "/work",
+                "name": "work"
+              }
+            ]
+          }
+        ],
+        "dnsPolicy": "ClusterFirst",
+        "restartPolicy": "Never",
+        "schedulerName": "default-scheduler",
+        "securityContext": {
+          "fsGroup": 10001,
+          "runAsGroup": 10001,
+          "runAsUser": 10001
+        },
+        "terminationGracePeriodSeconds": 30,
+        "volumes": [
+          {
+            "name": "work",
+            "persistentVolumeClaim": {
+              "claimName": "work"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "status": {
+    "completedIndexes": "0-3",
+    "completionTime": "2026-12-01T21:57:58Z",
+    "conditions": [
+      {
+        "lastProbeTime": "2026-12-01T21:57:58Z",
+        "lastTransitionTime": "2026-12-01T21:57:58Z",
+        "message": "Reached expected number of succeeded pods",
+        "reason": "CompletionsReached",
+        "status": "True",
+        "type": "SuccessCriteriaMet"
+      },
+      {
+        "lastProbeTime": "2026-12-01T21:57:58Z",
+        "lastTransitionTime": "2026-12-01T21:57:58Z",
+        "message": "Reached expected number of succeeded pods",
+        "reason": "CompletionsReached",
+        "status": "True",
+        "type": "Complete"
+      }
+    ],
+    "ready": 0,
+    "startTime": "2026-12-01T21:57:40Z",
+    "succeeded": 4,
+    "terminating": 0,
+    "uncountedTerminatedPods": {}
+  }
+}

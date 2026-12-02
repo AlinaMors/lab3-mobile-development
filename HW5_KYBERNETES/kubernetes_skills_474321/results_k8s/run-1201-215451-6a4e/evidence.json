@@ -1,0 +1,86 @@
+{
+  "run_id": "run-1201-215451-6a4e",
+  "started_at": "2026-12-01T21:54:51.255827+00:00",
+  "host": "Windows-10-10.0.19045-SP0",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "profile": "skills-lab-474321",
+  "image": "skills-pairs:run-1201-215451-6a4e",
+  "complete": true,
+  "checks": {
+    "cluster_and_image": true,
+    "oom_killed": true,
+    "measured_limit_and_success": true,
+    "s3_in_cluster": true,
+    "parallel_execution": true,
+    "all_pairs_match_hw3": true,
+    "insufficient_cpu": true,
+    "priority_preemption": true,
+    "namespace_quota": true
+  },
+  "source": {
+    "sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65",
+    "bytes": 847619384
+  },
+  "node": "skills-lab-474321",
+  "oom": {
+    "limit_mib": 16,
+    "pods_file": "oom-16.pods.json"
+  },
+  "memory": {
+    "profile_limit_mib": 512,
+    "profile": {
+      "label": "profile-512",
+      "exit_code": 0,
+      "seconds": 7.396527541999944,
+      "cgroup_peak_bytes": 536862720,
+      "cgroup_counter": "/sys/fs/cgroup/memory.peak",
+      "child_maxrss_kib": 27092,
+      "note": "cgroup includes wrapper, child, charged cache and kernel memory"
+    },
+    "margin": 1.25,
+    "rounding_mib": 16,
+    "tuned_limit_mib": 640,
+    "tuned": {
+      "label": "tuned",
+      "exit_code": 0,
+      "seconds": 7.125045293000085,
+      "cgroup_peak_bytes": 126631936,
+      "cgroup_counter": "/sys/fs/cgroup/memory.peak",
+      "child_maxrss_kib": 26684,
+      "note": "cgroup includes wrapper, child, charged cache and kernel memory"
+    }
+  },
+  "calculation": {
+    "all_pairs_equal": true,
+    "top10_equal": true,
+    "unique_pairs": 11950,
+    "pair_occurrences": 46696,
+    "missing_keys": 0,
+    "extra_keys": 0,
+    "different_counts": 0,
+    "reference": "results/mapreduce_1/counts_2.csv from uploaded homework 3",
+    "rows": 229388,
+    "selected": 3713,
+    "with_skills": 2743,
+    "source_sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65",
+    "parts": 4
+  },
+  "scheduling": {
+    "allocatable_cpu_m": "6000",
+    "already_requested_cpu_m": "975",
+    "free_cpu_m": 5025,
+    "each_test_pod_cpu_m": 3518
+  },
+  "preemption": {
+    "victim_uid": "2a8e5385-cd23-455d-98fb-ffe0761277e6",
+    "high_pod": "priority-high-1201-215451-6a4e",
+    "event_reason": "Preempted"
+  },
+  "quota": {
+    "hard_cpu_m": 700,
+    "each_request_cpu_m": 400,
+    "second_rejected": true,
+    "accepted_after_release": true
+  },
+  "finished_at": "2026-12-01T21:59:29.428328+00:00"
+}

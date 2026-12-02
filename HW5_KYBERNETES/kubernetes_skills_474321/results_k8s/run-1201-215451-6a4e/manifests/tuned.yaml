@@ -1,0 +1,65 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: pairs-tuned-1201-215451-6a4e
+  namespace: skills-lab-474321
+  labels:
+    app: skills-pairs
+    lab-run: run-1201-215451-6a4e
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: 1200
+  template:
+    metadata:
+      labels:
+        app: skills-pairs
+        lab-run: run-1201-215451-6a4e
+    spec:
+      restartPolicy: Never
+      securityContext:
+        runAsUser: 10001
+        runAsGroup: 10001
+        fsGroup: 10001
+      containers:
+      - name: pairs
+        image: skills-pairs:run-1201-215451-6a4e
+        imagePullPolicy: Never
+        command:
+        - python
+        - -m
+        - kube_lab.measure
+        - --outdir
+        - /work/run-1201-215451-6a4e/metrics
+        - --label
+        - tuned
+        - --
+        - python
+        - -m
+        - kube_lab.worker
+        - full
+        - --run-id
+        - run-1201-215451-6a4e
+        - --source
+        - /work/input.csv
+        - --out
+        - /work/run-1201-215451-6a4e/tuned
+        envFrom:
+        - secretRef:
+            name: lab-s3
+        env:
+        - name: S3_ENDPOINT
+          value: http://rustfs:9000
+        resources:
+          requests:
+            cpu: 200m
+            memory: 128Mi
+          limits:
+            cpu: 1000m
+            memory: 640Mi
+        volumeMounts:
+        - name: work
+          mountPath: /work
+      volumes:
+      - name: work
+        persistentVolumeClaim:
+          claimName: work

@@ -1,0 +1,61 @@
+Name:                     pairs-oom-16-1201-215451-6a4e
+Namespace:                skills-lab-474321
+Selector:                 batch.kubernetes.io/controller-uid=e83105a8-c1a0-4bc1-8f15-d6e9fd5ca247
+Labels:                   app=skills-pairs
+                          lab-run=run-1201-215451-6a4e
+Annotations:              <none>
+Parallelism:              1
+Completions:              1
+Completion Mode:          NonIndexed
+Suspend:                  false
+Backoff Limit:            0
+Start Time:               Wed, 02 Dec 2026 00:56:10 +0300
+Active Deadline Seconds:  1200s
+Pods Statuses:            0 Active (0 Ready) / 0 Succeeded / 1 Failed
+Pod Template:
+  Labels:  app=skills-pairs
+           batch.kubernetes.io/controller-uid=e83105a8-c1a0-4bc1-8f15-d6e9fd5ca247
+           batch.kubernetes.io/job-name=pairs-oom-16-1201-215451-6a4e
+           controller-uid=e83105a8-c1a0-4bc1-8f15-d6e9fd5ca247
+           job-name=pairs-oom-16-1201-215451-6a4e
+           lab-run=run-1201-215451-6a4e
+  Containers:
+   pairs:
+    Image:      skills-pairs:run-1201-215451-6a4e
+    Port:       <none>
+    Host Port:  <none>
+    Command:
+      python
+      -m
+      kube_lab.worker
+      full
+      --run-id
+      run-1201-215451-6a4e
+      --source
+      /work/input.csv
+      --out
+      /work/run-1201-215451-6a4e/oom-16
+    Limits:
+      cpu:     1
+      memory:  16Mi
+    Requests:
+      cpu:     200m
+      memory:  8Mi
+    Environment Variables from:
+      lab-s3  Secret  Optional: false
+    Environment:
+      S3_ENDPOINT:  http://rustfs:9000
+    Mounts:
+      /work from work (rw)
+  Volumes:
+   work:
+    Type:          PersistentVolumeClaim (a reference to a PersistentVolumeClaim in the same namespace)
+    ClaimName:     work
+    ReadOnly:      false
+  Node-Selectors:  <none>
+  Tolerations:     <none>
+Events:
+  Type     Reason                Age   From            Message
+  ----     ------                ----  ----            -------
+  Normal   SuccessfulCreate      15s   job-controller  Created pod: pairs-oom-16-1201-215451-6a4e-rj2f6
+  Warning  BackoffLimitExceeded  2s    job-controller  Job has reached the specified backoff limit

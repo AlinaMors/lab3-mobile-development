@@ -1,0 +1,26 @@
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata:
+  name: skills-service-474321
+value: 1000
+globalDefault: false
+preemptionPolicy: Never
+description: Keep the local S3 and transfer service above the experimental Pods
+---
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata:
+  name: skills-low-474321
+value: 10
+globalDefault: false
+preemptionPolicy: PreemptLowerPriority
+description: Low priority for the local homework experiment
+---
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata:
+  name: skills-high-474321
+value: 100
+globalDefault: false
+preemptionPolicy: PreemptLowerPriority
+description: High priority for the local homework experiment

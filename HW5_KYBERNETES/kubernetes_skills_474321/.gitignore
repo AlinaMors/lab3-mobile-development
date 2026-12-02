@@ -1,0 +1,10 @@
+.venv/
+.venv_lab/
+__pycache__/
+data/*
+!data/.gitkeep
+*.zip
+.env
+results_local/
+it_vacancies_2024.csv
+it_vacancies_2024.zip

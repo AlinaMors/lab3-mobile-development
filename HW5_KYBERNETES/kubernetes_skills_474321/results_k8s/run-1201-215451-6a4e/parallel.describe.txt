@@ -1,0 +1,76 @@
+Name:                     pairs-parallel-1201-215451-6a4e
+Namespace:                skills-lab-474321
+Selector:                 batch.kubernetes.io/controller-uid=6effb527-a866-47d3-b238-e7f121f3324e
+Labels:                   app=skills-pairs
+                          lab-run=run-1201-215451-6a4e
+Annotations:              <none>
+Parallelism:              2
+Completions:              4
+Completion Mode:          Indexed
+Suspend:                  false
+Backoff Limit:            2
+Start Time:               Wed, 02 Dec 2026 00:57:40 +0300
+Completed At:             Wed, 02 Dec 2026 00:57:58 +0300
+Duration:                 18s
+Active Deadline Seconds:  1200s
+Pods Statuses:            0 Active (0 Ready) / 4 Succeeded / 0 Failed
+Completed Indexes:        0-3
+Pod Template:
+  Labels:  app=skills-pairs
+           batch.kubernetes.io/controller-uid=6effb527-a866-47d3-b238-e7f121f3324e
+           batch.kubernetes.io/job-name=pairs-parallel-1201-215451-6a4e
+           controller-uid=6effb527-a866-47d3-b238-e7f121f3324e
+           job-name=pairs-parallel-1201-215451-6a4e
+           lab-run=run-1201-215451-6a4e
+  Containers:
+   pairs:
+    Image:      skills-pairs:run-1201-215451-6a4e
+    Port:       <none>
+    Host Port:  <none>
+    Command:
+      python
+      -m
+      kube_lab.measure
+      --outdir
+      /work/run-1201-215451-6a4e/metrics
+      --label
+      parallel
+      --
+      python
+      -m
+      kube_lab.worker
+      part
+      --run-id
+      run-1201-215451-6a4e
+      --source
+      /work/input.csv
+      --out
+      /work/run-1201-215451-6a4e/parallel
+    Limits:
+      cpu:     1
+      memory:  640Mi
+    Requests:
+      cpu:     200m
+      memory:  128Mi
+    Environment Variables from:
+      lab-s3  Secret  Optional: false
+    Environment:
+      S3_ENDPOINT:           http://rustfs:9000
+      JOB_COMPLETION_INDEX:   (v1:metadata.annotations['batch.kubernetes.io/job-completion-index'])
+    Mounts:
+      /work from work (rw)
+  Volumes:
+   work:
+    Type:          PersistentVolumeClaim (a reference to a PersistentVolumeClaim in the same namespace)
+    ClaimName:     work
+    ReadOnly:      false
+  Node-Selectors:  <none>
+  Tolerations:     <none>
+Events:
+  Type    Reason            Age   From            Message
+  ----    ------            ----  ----            -------
+  Normal  SuccessfulCreate  19s   job-controller  Created pod: pairs-parallel-1201-215451-6a4e-0-cv4cw
+  Normal  SuccessfulCreate  19s   job-controller  Created pod: pairs-parallel-1201-215451-6a4e-1-m5kz2
+  Normal  SuccessfulCreate  10s   job-controller  Created pod: pairs-parallel-1201-215451-6a4e-2-dmw5m
+  Normal  SuccessfulCreate  9s    job-controller  Created pod: pairs-parallel-1201-215451-6a4e-3-r4wdd
+  Normal  Completed         1s    job-controller  Job completed

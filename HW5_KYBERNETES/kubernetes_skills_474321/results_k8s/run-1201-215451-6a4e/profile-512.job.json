@@ -1,0 +1,149 @@
+{
+  "apiVersion": "batch/v1",
+  "kind": "Job",
+  "metadata": {
+    "annotations": {
+      "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"batch/v1\",\"kind\":\"Job\",\"metadata\":{\"annotations\":{},\"labels\":{\"app\":\"skills-pairs\",\"lab-run\":\"run-1201-215451-6a4e\"},\"name\":\"pairs-profile-512-1201-215451-6a4e\",\"namespace\":\"skills-lab-474321\"},\"spec\":{\"activeDeadlineSeconds\":1200,\"backoffLimit\":0,\"template\":{\"metadata\":{\"labels\":{\"app\":\"skills-pairs\",\"lab-run\":\"run-1201-215451-6a4e\"}},\"spec\":{\"containers\":[{\"command\":[\"python\",\"-m\",\"kube_lab.measure\",\"--outdir\",\"/work/run-1201-215451-6a4e/metrics\",\"--label\",\"profile-512\",\"--\",\"python\",\"-m\",\"kube_lab.worker\",\"full\",\"--run-id\",\"run-1201-215451-6a4e\",\"--source\",\"/work/input.csv\",\"--out\",\"/work/run-1201-215451-6a4e/profile-512\"],\"env\":[{\"name\":\"S3_ENDPOINT\",\"value\":\"http://rustfs:9000\"}],\"envFrom\":[{\"secretRef\":{\"name\":\"lab-s3\"}}],\"image\":\"skills-pairs:run-1201-215451-6a4e\",\"imagePullPolicy\":\"Never\",\"name\":\"pairs\",\"resources\":{\"limits\":{\"cpu\":\"1000m\",\"memory\":\"512Mi\"},\"requests\":{\"cpu\":\"200m\",\"memory\":\"128Mi\"}},\"volumeMounts\":[{\"mountPath\":\"/work\",\"name\":\"work\"}]}],\"restartPolicy\":\"Never\",\"securityContext\":{\"fsGroup\":10001,\"runAsGroup\":10001,\"runAsUser\":10001},\"volumes\":[{\"name\":\"work\",\"persistentVolumeClaim\":{\"claimName\":\"work\"}}]}}}}\n"
+    },
+    "creationTimestamp": "2026-12-01T21:56:26Z",
+    "generation": 1,
+    "labels": {
+      "app": "skills-pairs",
+      "lab-run": "run-1201-215451-6a4e"
+    },
+    "name": "pairs-profile-512-1201-215451-6a4e",
+    "namespace": "skills-lab-474321",
+    "resourceVersion": "1432",
+    "uid": "f511eedc-745d-409e-9f0c-17b5428d2ba3"
+  },
+  "spec": {
+    "activeDeadlineSeconds": 1200,
+    "backoffLimit": 0,
+    "completionMode": "NonIndexed",
+    "completions": 1,
+    "manualSelector": false,
+    "parallelism": 1,
+    "podReplacementPolicy": "TerminatingOrFailed",
+    "selector": {
+      "matchLabels": {
+        "batch.kubernetes.io/controller-uid": "f511eedc-745d-409e-9f0c-17b5428d2ba3"
+      }
+    },
+    "suspend": false,
+    "template": {
+      "metadata": {
+        "labels": {
+          "app": "skills-pairs",
+          "batch.kubernetes.io/controller-uid": "f511eedc-745d-409e-9f0c-17b5428d2ba3",
+          "batch.kubernetes.io/job-name": "pairs-profile-512-1201-215451-6a4e",
+          "controller-uid": "f511eedc-745d-409e-9f0c-17b5428d2ba3",
+          "job-name": "pairs-profile-512-1201-215451-6a4e",
+          "lab-run": "run-1201-215451-6a4e"
+        }
+      },
+      "spec": {
+        "containers": [
+          {
+            "command": [
+              "python",
+              "-m",
+              "kube_lab.measure",
+              "--outdir",
+              "/work/run-1201-215451-6a4e/metrics",
+              "--label",
+              "profile-512",
+              "--",
+              "python",
+              "-m",
+              "kube_lab.worker",
+              "full",
+              "--run-id",
+              "run-1201-215451-6a4e",
+              "--source",
+              "/work/input.csv",
+              "--out",
+              "/work/run-1201-215451-6a4e/profile-512"
+            ],
+            "env": [
+              {
+                "name": "S3_ENDPOINT",
+                "value": "http://rustfs:9000"
+              }
+            ],
+            "envFrom": [
+              {
+                "secretRef": {
+                  "name": "lab-s3"
+                }
+              }
+            ],
+            "image": "skills-pairs:run-1201-215451-6a4e",
+            "imagePullPolicy": "Never",
+            "name": "pairs",
+            "resources": {
+              "limits": {
+                "cpu": "1",
+                "memory": "512Mi"
+              },
+              "requests": {
+                "cpu": "200m",
+                "memory": "128Mi"
+              }
+            },
+            "terminationMessagePath": "/dev/termination-log",
+            "terminationMessagePolicy": "File",
+            "volumeMounts": [
+              {
+                "mountPath": "/work",
+                "name": "work"
+              }
+            ]
+          }
+        ],
+        "dnsPolicy": "ClusterFirst",
+        "restartPolicy": "Never",
+        "schedulerName": "default-scheduler",
+        "securityContext": {
+          "fsGroup": 10001,
+          "runAsGroup": 10001,
+          "runAsUser": 10001
+        },
+        "terminationGracePeriodSeconds": 30,
+        "volumes": [
+          {
+            "name": "work",
+            "persistentVolumeClaim": {
+              "claimName": "work"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "status": {
+    "completionTime": "2026-12-01T21:56:36Z",
+    "conditions": [
+      {
+        "lastProbeTime": "2026-12-01T21:56:36Z",
+        "lastTransitionTime": "2026-12-01T21:56:36Z",
+        "message": "Reached expected number of succeeded pods",
+        "reason": "CompletionsReached",
+        "status": "True",
+        "type": "SuccessCriteriaMet"
+      },
+      {
+        "lastProbeTime": "2026-12-01T21:56:36Z",
+        "lastTransitionTime": "2026-12-01T21:56:36Z",
+        "message": "Reached expected number of succeeded pods",
+        "reason": "CompletionsReached",
+        "status": "True",
+        "type": "Complete"
+      }
+    ],
+    "ready": 0,
+    "startTime": "2026-12-01T21:56:26Z",
+    "succeeded": 1,
+    "terminating": 0,
+    "uncountedTerminatedPods": {}
+  }
+}

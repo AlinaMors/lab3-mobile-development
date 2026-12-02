@@ -1,0 +1,9 @@
+{
+  "label": "tuned",
+  "exit_code": 0,
+  "seconds": 7.125045293000085,
+  "cgroup_peak_bytes": 126631936,
+  "cgroup_counter": "/sys/fs/cgroup/memory.peak",
+  "child_maxrss_kib": 26684,
+  "note": "cgroup includes wrapper, child, charged cache and kernel memory"
+}

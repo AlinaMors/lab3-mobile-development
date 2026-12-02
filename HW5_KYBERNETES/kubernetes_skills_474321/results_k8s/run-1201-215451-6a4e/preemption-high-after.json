@@ -1,0 +1,238 @@
+{
+  "apiVersion": "v1",
+  "kind": "Pod",
+  "metadata": {
+    "annotations": {
+      "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Pod\",\"metadata\":{\"annotations\":{},\"labels\":{\"app\":\"skills-scheduler-experiment\",\"lab-run\":\"run-1201-215451-6a4e\"},\"name\":\"priority-high-1201-215451-6a4e\",\"namespace\":\"skills-lab-474321\"},\"spec\":{\"containers\":[{\"command\":[\"python\",\"-c\",\"import time; time.sleep(3600)\"],\"image\":\"skills-pairs:run-1201-215451-6a4e\",\"imagePullPolicy\":\"Never\",\"name\":\"hold\",\"resources\":{\"limits\":{\"cpu\":\"3518m\",\"memory\":\"64Mi\"},\"requests\":{\"cpu\":\"3518m\",\"memory\":\"32Mi\"}}}],\"nodeSelector\":{\"kubernetes.io/hostname\":\"skills-lab-474321\"},\"priorityClassName\":\"skills-high-474321\",\"restartPolicy\":\"Never\",\"terminationGracePeriodSeconds\":0}}\n"
+    },
+    "creationTimestamp": "2026-12-01T21:58:17Z",
+    "generation": 1,
+    "labels": {
+      "app": "skills-scheduler-experiment",
+      "lab-run": "run-1201-215451-6a4e"
+    },
+    "name": "priority-high-1201-215451-6a4e",
+    "namespace": "skills-lab-474321",
+    "resourceVersion": "1671",
+    "uid": "923106a3-ef50-46ac-865a-0a5dc388eb85"
+  },
+  "spec": {
+    "containers": [
+      {
+        "command": [
+          "python",
+          "-c",
+          "import time; time.sleep(3600)"
+        ],
+        "image": "skills-pairs:run-1201-215451-6a4e",
+        "imagePullPolicy": "Never",
+        "name": "hold",
+        "resources": {
+          "limits": {
+            "cpu": "3518m",
+            "memory": "64Mi"
+          },
+          "requests": {
+            "cpu": "3518m",
+            "memory": "32Mi"
+          }
+        },
+        "terminationMessagePath": "/dev/termination-log",
+        "terminationMessagePolicy": "File",
+        "volumeMounts": [
+          {
+            "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+            "name": "kube-api-access-mfsmf",
+            "readOnly": true
+          }
+        ]
+      }
+    ],
+    "dnsPolicy": "ClusterFirst",
+    "enableServiceLinks": true,
+    "nodeName": "skills-lab-474321",
+    "nodeSelector": {
+      "kubernetes.io/hostname": "skills-lab-474321"
+    },
+    "preemptionPolicy": "PreemptLowerPriority",
+    "priority": 100,
+    "priorityClassName": "skills-high-474321",
+    "restartPolicy": "Never",
+    "schedulerName": "default-scheduler",
+    "securityContext": {},
+    "serviceAccount": "default",
+    "serviceAccountName": "default",
+    "terminationGracePeriodSeconds": 0,
+    "tolerations": [
+      {
+        "effect": "NoExecute",
+        "key": "node.kubernetes.io/not-ready",
+        "operator": "Exists",
+        "tolerationSeconds": 300
+      },
+      {
+        "effect": "NoExecute",
+        "key": "node.kubernetes.io/unreachable",
+        "operator": "Exists",
+        "tolerationSeconds": 300
+      }
+    ],
+    "volumes": [
+      {
+        "name": "kube-api-access-mfsmf",
+        "projected": {
+          "defaultMode": 420,
+          "sources": [
+            {
+              "serviceAccountToken": {
+                "expirationSeconds": 3607,
+                "path": "token"
+              }
+            },
+            {
+              "configMap": {
+                "items": [
+                  {
+                    "key": "ca.crt",
+                    "path": "ca.crt"
+                  }
+                ],
+                "name": "kube-root-ca.crt"
+              }
+            },
+            {
+              "downwardAPI": {
+                "items": [
+                  {
+                    "fieldRef": {
+                      "apiVersion": "v1",
+                      "fieldPath": "metadata.namespace"
+                    },
+                    "path": "namespace"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "status": {
+    "allocatedResources": {
+      "cpu": "3518m",
+      "memory": "32Mi"
+    },
+    "conditions": [
+      {
+        "lastProbeTime": null,
+        "lastTransitionTime": "2026-12-01T21:58:18Z",
+        "observedGeneration": 1,
+        "status": "True",
+        "type": "PodReadyToStartContainers"
+      },
+      {
+        "lastProbeTime": null,
+        "lastTransitionTime": "2026-12-01T21:58:17Z",
+        "observedGeneration": 1,
+        "status": "True",
+        "type": "Initialized"
+      },
+      {
+        "lastProbeTime": null,
+        "lastTransitionTime": "2026-12-01T21:58:18Z",
+        "observedGeneration": 1,
+        "status": "True",
+        "type": "Ready"
+      },
+      {
+        "lastProbeTime": null,
+        "lastTransitionTime": "2026-12-01T21:58:18Z",
+        "observedGeneration": 1,
+        "status": "True",
+        "type": "ContainersReady"
+      },
+      {
+        "lastProbeTime": null,
+        "lastTransitionTime": "2026-12-01T21:58:17Z",
+        "observedGeneration": 1,
+        "status": "True",
+        "type": "PodScheduled"
+      }
+    ],
+    "containerStatuses": [
+      {
+        "allocatedResources": {
+          "cpu": "3518m",
+          "memory": "32Mi"
+        },
+        "containerID": "containerd://92d03b0d98e528667b5b1a2083e45384562e138ec0829830059d85e5f06c40d6",
+        "image": "docker.io/library/skills-pairs:fixed",
+        "imageID": "sha256:556bfb82a59ca34f9a2cdf5e1fae9410765b3639884d636351c4425eee1bdf3d",
+        "lastState": {},
+        "name": "hold",
+        "ready": true,
+        "resources": {
+          "limits": {
+            "cpu": "3518m",
+            "memory": "64Mi"
+          },
+          "requests": {
+            "cpu": "3518m",
+            "memory": "32Mi"
+          }
+        },
+        "restartCount": 0,
+        "started": true,
+        "state": {
+          "running": {
+            "startedAt": "2026-12-01T21:58:18Z"
+          }
+        },
+        "user": {
+          "linux": {
+            "gid": 10001,
+            "supplementalGroups": [
+              10001
+            ],
+            "uid": 10001
+          }
+        },
+        "volumeMounts": [
+          {
+            "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+            "name": "kube-api-access-mfsmf",
+            "readOnly": true,
+            "recursiveReadOnly": "Disabled"
+          }
+        ]
+      }
+    ],
+    "hostIP": "192.168.49.2",
+    "hostIPs": [
+      {
+        "ip": "192.168.49.2"
+      }
+    ],
+    "observedGeneration": 1,
+    "phase": "Running",
+    "podIP": "10.244.0.17",
+    "podIPs": [
+      {
+        "ip": "10.244.0.17"
+      }
+    ],
+    "qosClass": "Burstable",
+    "resources": {
+      "limits": {
+        "cpu": "3518m",
+        "memory": "64Mi"
+      },
+      "requests": {
+        "cpu": "3518m",
+        "memory": "32Mi"
+      }
+    },
+    "startTime": "2026-12-01T21:58:17Z"
+  }
+}

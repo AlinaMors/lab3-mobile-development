@@ -1,0 +1,71 @@
+Name:                     pairs-final-1201-215451-6a4e
+Namespace:                skills-lab-474321
+Selector:                 batch.kubernetes.io/controller-uid=9614d8fd-7178-4d67-bcda-96076cab4bb4
+Labels:                   app=skills-pairs
+                          lab-run=run-1201-215451-6a4e
+Annotations:              <none>
+Parallelism:              1
+Completions:              1
+Completion Mode:          NonIndexed
+Suspend:                  false
+Backoff Limit:            0
+Start Time:               Wed, 02 Dec 2026 00:58:01 +0300
+Completed At:             Wed, 02 Dec 2026 00:58:06 +0300
+Duration:                 5s
+Active Deadline Seconds:  1200s
+Pods Statuses:            0 Active (0 Ready) / 1 Succeeded / 0 Failed
+Pod Template:
+  Labels:  app=skills-pairs
+           batch.kubernetes.io/controller-uid=9614d8fd-7178-4d67-bcda-96076cab4bb4
+           batch.kubernetes.io/job-name=pairs-final-1201-215451-6a4e
+           controller-uid=9614d8fd-7178-4d67-bcda-96076cab4bb4
+           job-name=pairs-final-1201-215451-6a4e
+           lab-run=run-1201-215451-6a4e
+  Containers:
+   pairs:
+    Image:      skills-pairs:run-1201-215451-6a4e
+    Port:       <none>
+    Host Port:  <none>
+    Command:
+      python
+      -m
+      kube_lab.measure
+      --outdir
+      /work/run-1201-215451-6a4e/metrics
+      --label
+      final
+      --
+      python
+      -m
+      kube_lab.worker
+      reduce
+      --run-id
+      run-1201-215451-6a4e
+      --source
+      /work/input.csv
+      --out
+      /work/run-1201-215451-6a4e/final
+    Limits:
+      cpu:     1
+      memory:  640Mi
+    Requests:
+      cpu:     200m
+      memory:  128Mi
+    Environment Variables from:
+      lab-s3  Secret  Optional: false
+    Environment:
+      S3_ENDPOINT:  http://rustfs:9000
+    Mounts:
+      /work from work (rw)
+  Volumes:
+   work:
+    Type:          PersistentVolumeClaim (a reference to a PersistentVolumeClaim in the same namespace)
+    ClaimName:     work
+    ReadOnly:      false
+  Node-Selectors:  <none>
+  Tolerations:     <none>
+Events:
+  Type    Reason            Age   From            Message
+  ----    ------            ----  ----            -------
+  Normal  SuccessfulCreate  7s    job-controller  Created pod: pairs-final-1201-215451-6a4e-z4qdg
+  Normal  Completed         2s    job-controller  Job completed

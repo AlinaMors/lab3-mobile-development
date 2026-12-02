@@ -1,0 +1,115 @@
+{
+  "apiVersion": "v1",
+  "items": [
+    {
+      "apiVersion": "v1",
+      "kind": "PersistentVolumeClaim",
+      "metadata": {
+        "annotations": {
+          "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"PersistentVolumeClaim\",\"metadata\":{\"annotations\":{},\"name\":\"rustfs-data\",\"namespace\":\"skills-lab-474321\"},\"spec\":{\"accessModes\":[\"ReadWriteOnce\"],\"resources\":{\"requests\":{\"storage\":\"4Gi\"}}}}\n",
+          "pv.kubernetes.io/bind-completed": "yes",
+          "pv.kubernetes.io/bound-by-controller": "yes",
+          "volume.beta.kubernetes.io/storage-provisioner": "k8s.io/minikube-hostpath",
+          "volume.kubernetes.io/storage-provisioner": "k8s.io/minikube-hostpath"
+        },
+        "creationTimestamp": "2026-12-01T05:41:09Z",
+        "finalizers": [
+          "kubernetes.io/pvc-protection"
+        ],
+        "name": "rustfs-data",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1281",
+        "uid": "f3257b2b-d4df-459a-8c82-7d9d898ecc2c"
+      },
+      "spec": {
+        "accessModes": [
+          "ReadWriteOnce"
+        ],
+        "resources": {
+          "requests": {
+            "storage": "4Gi"
+          }
+        },
+        "storageClassName": "standard",
+        "volumeMode": "Filesystem",
+        "volumeName": "pvc-f3257b2b-d4df-459a-8c82-7d9d898ecc2c"
+      },
+      "status": {
+        "accessModes": [
+          "ReadWriteOnce"
+        ],
+        "capacity": {
+          "storage": "4Gi"
+        },
+        "conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-01T21:55:24Z",
+            "message": "A pod is currently referencing this PVC",
+            "reason": "PodUsingPVC",
+            "status": "False",
+            "type": "Unused"
+          }
+        ],
+        "phase": "Bound"
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "PersistentVolumeClaim",
+      "metadata": {
+        "annotations": {
+          "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"PersistentVolumeClaim\",\"metadata\":{\"annotations\":{},\"name\":\"work\",\"namespace\":\"skills-lab-474321\"},\"spec\":{\"accessModes\":[\"ReadWriteOnce\"],\"resources\":{\"requests\":{\"storage\":\"3Gi\"}}}}\n",
+          "pv.kubernetes.io/bind-completed": "yes",
+          "pv.kubernetes.io/bound-by-controller": "yes",
+          "volume.beta.kubernetes.io/storage-provisioner": "k8s.io/minikube-hostpath",
+          "volume.kubernetes.io/storage-provisioner": "k8s.io/minikube-hostpath"
+        },
+        "creationTimestamp": "2026-12-01T05:41:09Z",
+        "finalizers": [
+          "kubernetes.io/pvc-protection"
+        ],
+        "name": "work",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1348",
+        "uid": "b30c8395-3c26-4907-949d-191c69bf9620"
+      },
+      "spec": {
+        "accessModes": [
+          "ReadWriteOnce"
+        ],
+        "resources": {
+          "requests": {
+            "storage": "3Gi"
+          }
+        },
+        "storageClassName": "standard",
+        "volumeMode": "Filesystem",
+        "volumeName": "pvc-b30c8395-3c26-4907-949d-191c69bf9620"
+      },
+      "status": {
+        "accessModes": [
+          "ReadWriteOnce"
+        ],
+        "capacity": {
+          "storage": "3Gi"
+        },
+        "conditions": [
+          {
+            "lastProbeTime": null,
+            "lastTransitionTime": "2026-12-01T21:55:56Z",
+            "message": "A pod is currently referencing this PVC",
+            "reason": "PodUsingPVC",
+            "status": "False",
+            "type": "Unused"
+          }
+        ],
+        "phase": "Bound"
+      }
+    }
+  ],
+  "kind": "List",
+  "metadata": {
+    "resourceVersion": ""
+  }
+}

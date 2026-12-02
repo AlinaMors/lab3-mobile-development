@@ -1,0 +1,39 @@
+{
+  "apiVersion": "v1",
+  "kind": "ResourceQuota",
+  "metadata": {
+    "annotations": {
+      "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"ResourceQuota\",\"metadata\":{\"annotations\":{},\"name\":\"training-quota\",\"namespace\":\"skills-quota-474321\"},\"spec\":{\"hard\":{\"limits.cpu\":\"1500m\",\"limits.memory\":\"512Mi\",\"pods\":\"4\",\"requests.cpu\":\"700m\",\"requests.memory\":\"256Mi\"}}}\n"
+    },
+    "creationTimestamp": "2026-12-01T05:41:08Z",
+    "name": "training-quota",
+    "namespace": "skills-quota-474321",
+    "resourceVersion": "1679",
+    "uid": "0526f1d4-46ec-463e-9b58-182c3bdcb405"
+  },
+  "spec": {
+    "hard": {
+      "limits.cpu": "1500m",
+      "limits.memory": "512Mi",
+      "pods": "4",
+      "requests.cpu": "700m",
+      "requests.memory": "256Mi"
+    }
+  },
+  "status": {
+    "hard": {
+      "limits.cpu": "1500m",
+      "limits.memory": "512Mi",
+      "pods": "4",
+      "requests.cpu": "700m",
+      "requests.memory": "256Mi"
+    },
+    "used": {
+      "limits.cpu": "500m",
+      "limits.memory": "64Mi",
+      "pods": "1",
+      "requests.cpu": "400m",
+      "requests.memory": "32Mi"
+    }
+  }
+}

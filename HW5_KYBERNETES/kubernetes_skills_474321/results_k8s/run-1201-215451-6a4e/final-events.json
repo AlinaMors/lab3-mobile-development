@@ -1,0 +1,4128 @@
+{
+  "apiVersion": "v1",
+  "items": [
+    {
+      "action": "Binding",
+      "apiVersion": "v1",
+      "eventTime": "2026-12-01T21:58:11.104793Z",
+      "firstTimestamp": null,
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "cpu-holder-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1624",
+        "uid": "41bd6984-b143-4f01-abb1-444b6a643b49"
+      },
+      "kind": "Event",
+      "lastTimestamp": null,
+      "message": "Successfully assigned skills-lab-474321/cpu-holder-1201-215451-6a4e to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:11Z",
+        "name": "cpu-holder-1201-215451-6a4e.18ed40165840efc6",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1626",
+        "uid": "dffa3f51-df28-4252-999d-69b29dcb23ae"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-skills-lab-474321",
+      "source": {},
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:11Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{hold}",
+        "kind": "Pod",
+        "name": "cpu-holder-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1625",
+        "uid": "41bd6984-b143-4f01-abb1-444b6a643b49"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:11Z",
+      "message": "Container image \"skills-pairs:run-1201-215451-6a4e\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:11Z",
+        "name": "cpu-holder-1201-215451-6a4e.18ed401675588b83",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1628",
+        "uid": "636d6012-9e76-48b4-9aab-7e3804503d7d"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:11Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{hold}",
+        "kind": "Pod",
+        "name": "cpu-holder-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1625",
+        "uid": "41bd6984-b143-4f01-abb1-444b6a643b49"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:11Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:11Z",
+        "name": "cpu-holder-1201-215451-6a4e.18ed401679307945",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1630",
+        "uid": "425989b6-d946-4667-878d-ae519afaf26f"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:11Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{hold}",
+        "kind": "Pod",
+        "name": "cpu-holder-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1625",
+        "uid": "41bd6984-b143-4f01-abb1-444b6a643b49"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:11Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:11Z",
+        "name": "cpu-holder-1201-215451-6a4e.18ed40167be20ed2",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1631",
+        "uid": "5ed026e6-3ffe-4071-95f4-9587ae0ed969"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:14Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{hold}",
+        "kind": "Pod",
+        "name": "cpu-holder-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1625",
+        "uid": "41bd6984-b143-4f01-abb1-444b6a643b49"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:14Z",
+      "message": "Stopping container hold",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:14Z",
+        "name": "cpu-holder-1201-215451-6a4e.18ed40172955525d",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1641",
+        "uid": "310e1a2d-d258-4ad0-bdf0-6e04958a055d"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "action": "Scheduling",
+      "apiVersion": "v1",
+      "eventTime": "2026-12-01T21:58:13.676823Z",
+      "firstTimestamp": null,
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "cpu-waiting-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1634",
+        "uid": "33cbea8d-b023-4a3e-8e8f-53ac6f431bf0"
+      },
+      "kind": "Event",
+      "lastTimestamp": null,
+      "message": "0/1 nodes are available: 1 Insufficient cpu. preemption: 0/1 nodes are available: 1 No preemption victims found for incoming pod.",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:13Z",
+        "name": "cpu-waiting-1201-215451-6a4e.18ed4016f18edf12",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1635",
+        "uid": "4f55fb79-df0b-4a29-850f-3d15c121f340"
+      },
+      "reason": "FailedScheduling",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-skills-lab-474321",
+      "source": {},
+      "type": "Warning"
+    },
+    {
+      "action": "Binding",
+      "apiVersion": "v1",
+      "eventTime": "2026-12-01T21:58:01.630463Z",
+      "firstTimestamp": null,
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "pairs-final-1201-215451-6a4e-z4qdg",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1596",
+        "uid": "9df0d8cb-586d-4b5c-b66f-58ffe7735f87"
+      },
+      "kind": "Event",
+      "lastTimestamp": null,
+      "message": "Successfully assigned skills-lab-474321/pairs-final-1201-215451-6a4e-z4qdg to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:01Z",
+        "name": "pairs-final-1201-215451-6a4e-z4qdg.18ed4014238a1332",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1600",
+        "uid": "4d387da3-d013-474a-919c-0ce483259d2b"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-skills-lab-474321",
+      "source": {},
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:02Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-final-1201-215451-6a4e-z4qdg",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1598",
+        "uid": "9df0d8cb-586d-4b5c-b66f-58ffe7735f87"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:02Z",
+      "message": "Container image \"skills-pairs:run-1201-215451-6a4e\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:02Z",
+        "name": "pairs-final-1201-215451-6a4e-z4qdg.18ed401440a38c93",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1602",
+        "uid": "66fd5eac-b2e4-49d1-888a-0bef4f51b2b7"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:02Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-final-1201-215451-6a4e-z4qdg",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1598",
+        "uid": "9df0d8cb-586d-4b5c-b66f-58ffe7735f87"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:02Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:02Z",
+        "name": "pairs-final-1201-215451-6a4e-z4qdg.18ed401444bb6c9f",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1604",
+        "uid": "4f949fa7-d8a6-4f9d-a31a-b1e9aa759b6f"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:02Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-final-1201-215451-6a4e-z4qdg",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1598",
+        "uid": "9df0d8cb-586d-4b5c-b66f-58ffe7735f87"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:02Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:02Z",
+        "name": "pairs-final-1201-215451-6a4e-z4qdg.18ed401447822053",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1605",
+        "uid": "17169e51-b83f-499f-94c3-912e1d12c604"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:01Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-final-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1595",
+        "uid": "9614d8fd-7178-4d67-bcda-96076cab4bb4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:01Z",
+      "message": "Created pod: pairs-final-1201-215451-6a4e-z4qdg",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:01Z",
+        "name": "pairs-final-1201-215451-6a4e.18ed401422d05f03",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1597",
+        "uid": "3fab315a-01ca-4b68-aa1f-68336f256323"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:06Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-final-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1613",
+        "uid": "9614d8fd-7178-4d67-bcda-96076cab4bb4"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:06Z",
+      "message": "Job completed",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:06Z",
+        "name": "pairs-final-1201-215451-6a4e.18ed4015351e9c3d",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1616",
+        "uid": "c0d1f03f-2274-4785-9ebf-162cc26977f1"
+      },
+      "reason": "Completed",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:04Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "pairs-oom-16-1201-053647-1575-285db",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "621",
+        "uid": "7ee222ff-8769-4474-9d56-2c6c844362d3"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:04Z",
+      "message": "Successfully assigned skills-lab-474321/pairs-oom-16-1201-053647-1575-285db to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:04Z",
+        "name": "pairs-oom-16-1201-053647-1575-285db.18ed0ad2401109ff",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "625",
+        "uid": "109a4d52-957a-4101-9747-8b257e9a73c2"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:05Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-oom-16-1201-053647-1575-285db",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "622",
+        "uid": "7ee222ff-8769-4474-9d56-2c6c844362d3"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:05Z",
+      "message": "Container image \"skills-pairs:run-1201-053647-1575\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:05Z",
+        "name": "pairs-oom-16-1201-053647-1575-285db.18ed0ad25d6faef4",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "627",
+        "uid": "5830cd66-03ee-42aa-9420-cd2f27097a71"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:05Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-oom-16-1201-053647-1575-285db",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "622",
+        "uid": "7ee222ff-8769-4474-9d56-2c6c844362d3"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:05Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:05Z",
+        "name": "pairs-oom-16-1201-053647-1575-285db.18ed0ad261efc5e5",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "629",
+        "uid": "fdcbec0a-dfb1-478c-9dfe-61dbe11ccbc6"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:05Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-oom-16-1201-053647-1575-285db",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "622",
+        "uid": "7ee222ff-8769-4474-9d56-2c6c844362d3"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:05Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:05Z",
+        "name": "pairs-oom-16-1201-053647-1575-285db.18ed0ad26491d334",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "630",
+        "uid": "79d09fca-9e9d-4bf6-bbc6-640dd1522ae2"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:04Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-oom-16-1201-053647-1575",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "620",
+        "uid": "2a58dea8-99bb-4ec6-9cc3-2e8cb4c80223"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:04Z",
+      "message": "Created pod: pairs-oom-16-1201-053647-1575-285db",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:04Z",
+        "name": "pairs-oom-16-1201-053647-1575.18ed0ad23ee5a24e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "624",
+        "uid": "d60cb083-08c1-4255-bb7c-f0cdb5ec880c"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:19Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-oom-16-1201-053647-1575",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "648",
+        "uid": "2a58dea8-99bb-4ec6-9cc3-2e8cb4c80223"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:19Z",
+      "message": "Job has reached the specified backoff limit",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:19Z",
+        "name": "pairs-oom-16-1201-053647-1575.18ed0ad5b823cd06",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "651",
+        "uid": "ecf78d3f-cace-40d0-a200-4634309ed650"
+      },
+      "reason": "BackoffLimitExceeded",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Warning"
+    },
+    {
+      "action": "Binding",
+      "apiVersion": "v1",
+      "eventTime": "2026-12-01T21:56:10.136917Z",
+      "firstTimestamp": null,
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "pairs-oom-16-1201-215451-6a4e-rj2f6",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1371",
+        "uid": "27f0a065-c895-4bbe-a2e6-055dd39a4484"
+      },
+      "kind": "Event",
+      "lastTimestamp": null,
+      "message": "Successfully assigned skills-lab-474321/pairs-oom-16-1201-215451-6a4e-rj2f6 to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:10Z",
+        "name": "pairs-oom-16-1201-215451-6a4e-rj2f6.18ed3ffa2e0198a1",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1375",
+        "uid": "b1a9fda2-5217-490d-8eed-83177a7dfb78"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-skills-lab-474321",
+      "source": {},
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:56:10Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-oom-16-1201-215451-6a4e-rj2f6",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1373",
+        "uid": "27f0a065-c895-4bbe-a2e6-055dd39a4484"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:56:10Z",
+      "message": "Container image \"skills-pairs:run-1201-215451-6a4e\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:10Z",
+        "name": "pairs-oom-16-1201-215451-6a4e-rj2f6.18ed3ffa4a63fe49",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1378",
+        "uid": "501bf97b-f4d2-47f6-a969-49ca6f014243"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:56:10Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-oom-16-1201-215451-6a4e-rj2f6",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1373",
+        "uid": "27f0a065-c895-4bbe-a2e6-055dd39a4484"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:56:10Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:10Z",
+        "name": "pairs-oom-16-1201-215451-6a4e-rj2f6.18ed3ffa4dd727bd",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1380",
+        "uid": "da09e488-1bba-4de2-9f92-de40d5473903"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:56:10Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-oom-16-1201-215451-6a4e-rj2f6",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1373",
+        "uid": "27f0a065-c895-4bbe-a2e6-055dd39a4484"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:56:10Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:10Z",
+        "name": "pairs-oom-16-1201-215451-6a4e-rj2f6.18ed3ffa51b76c55",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1381",
+        "uid": "5f4491ea-d56e-44c3-9de5-f01ba69b025b"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:56:10Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-oom-16-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1370",
+        "uid": "e83105a8-c1a0-4bc1-8f15-d6e9fd5ca247"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:56:10Z",
+      "message": "Created pod: pairs-oom-16-1201-215451-6a4e-rj2f6",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:10Z",
+        "name": "pairs-oom-16-1201-215451-6a4e.18ed3ffa2ce958e3",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1372",
+        "uid": "45f88b47-fdfa-4f2f-b674-b5a1357cb00c"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:56:23Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-oom-16-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1397",
+        "uid": "e83105a8-c1a0-4bc1-8f15-d6e9fd5ca247"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:56:23Z",
+      "message": "Job has reached the specified backoff limit",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:23Z",
+        "name": "pairs-oom-16-1201-215451-6a4e.18ed3ffd637db650",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1400",
+        "uid": "2afab205-d552-4114-b666-feb3743e0406"
+      },
+      "reason": "BackoffLimitExceeded",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Warning"
+    },
+    {
+      "action": "Binding",
+      "apiVersion": "v1",
+      "eventTime": "2026-12-01T21:57:40.169748Z",
+      "firstTimestamp": null,
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "pairs-parallel-1201-215451-6a4e-0-cv4cw",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1512",
+        "uid": "7e5e5002-e290-43b5-ab0f-e3084e0428bd"
+      },
+      "kind": "Event",
+      "lastTimestamp": null,
+      "message": "Successfully assigned skills-lab-474321/pairs-parallel-1201-215451-6a4e-0-cv4cw to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:40Z",
+        "name": "pairs-parallel-1201-215451-6a4e-0-cv4cw.18ed400f24619810",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1519",
+        "uid": "3873d463-548e-4cc6-932c-0db034afca2e"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-skills-lab-474321",
+      "source": {},
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:40Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-parallel-1201-215451-6a4e-0-cv4cw",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1513",
+        "uid": "7e5e5002-e290-43b5-ab0f-e3084e0428bd"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:40Z",
+      "message": "Container image \"skills-pairs:run-1201-215451-6a4e\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:40Z",
+        "name": "pairs-parallel-1201-215451-6a4e-0-cv4cw.18ed400f44a032f2",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1525",
+        "uid": "0e09a107-4f51-4e62-adde-4f76292623d9"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:40Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-parallel-1201-215451-6a4e-0-cv4cw",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1513",
+        "uid": "7e5e5002-e290-43b5-ab0f-e3084e0428bd"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:40Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:40Z",
+        "name": "pairs-parallel-1201-215451-6a4e-0-cv4cw.18ed400f4b0e212c",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1528",
+        "uid": "6b5a037b-15d8-4d0e-94ca-ec765e70d03a"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:40Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-parallel-1201-215451-6a4e-0-cv4cw",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1513",
+        "uid": "7e5e5002-e290-43b5-ab0f-e3084e0428bd"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:40Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:40Z",
+        "name": "pairs-parallel-1201-215451-6a4e-0-cv4cw.18ed400f4dcc8509",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1529",
+        "uid": "851f2dfb-32fe-4ddb-8696-8c34213f1496"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "action": "Binding",
+      "apiVersion": "v1",
+      "eventTime": "2026-12-01T21:57:40.189674Z",
+      "firstTimestamp": null,
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "pairs-parallel-1201-215451-6a4e-1-m5kz2",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1514",
+        "uid": "b73ee389-7a82-4a26-9165-706df0eef259"
+      },
+      "kind": "Event",
+      "lastTimestamp": null,
+      "message": "Successfully assigned skills-lab-474321/pairs-parallel-1201-215451-6a4e-1-m5kz2 to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:40Z",
+        "name": "pairs-parallel-1201-215451-6a4e-1-m5kz2.18ed400f25919267",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1521",
+        "uid": "7eaf4fae-08aa-4a26-9fe7-36e21ec9c512"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-skills-lab-474321",
+      "source": {},
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:40Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-parallel-1201-215451-6a4e-1-m5kz2",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1517",
+        "uid": "b73ee389-7a82-4a26-9165-706df0eef259"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:40Z",
+      "message": "Container image \"skills-pairs:run-1201-215451-6a4e\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:40Z",
+        "name": "pairs-parallel-1201-215451-6a4e-1-m5kz2.18ed400f43ef2d83",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1523",
+        "uid": "b726bf1e-bbaf-4791-a556-9ffd072bf935"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:40Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-parallel-1201-215451-6a4e-1-m5kz2",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1517",
+        "uid": "b73ee389-7a82-4a26-9165-706df0eef259"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:40Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:40Z",
+        "name": "pairs-parallel-1201-215451-6a4e-1-m5kz2.18ed400f4a313dfe",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1527",
+        "uid": "8d371209-2d8d-4fab-88b6-b546fcccc12c"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:40Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-parallel-1201-215451-6a4e-1-m5kz2",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1517",
+        "uid": "b73ee389-7a82-4a26-9165-706df0eef259"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:40Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:40Z",
+        "name": "pairs-parallel-1201-215451-6a4e-1-m5kz2.18ed400f4dd3a298",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1530",
+        "uid": "10cd7dca-6ac2-45d5-a018-78d62b4f7a7d"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "action": "Binding",
+      "apiVersion": "v1",
+      "eventTime": "2026-12-01T21:57:49.149618Z",
+      "firstTimestamp": null,
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "pairs-parallel-1201-215451-6a4e-2-dmw5m",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1546",
+        "uid": "82f51f3a-ef9c-4670-b0ff-37d538ba0502"
+      },
+      "kind": "Event",
+      "lastTimestamp": null,
+      "message": "Successfully assigned skills-lab-474321/pairs-parallel-1201-215451-6a4e-2-dmw5m to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:49Z",
+        "name": "pairs-parallel-1201-215451-6a4e-2-dmw5m.18ed40113b9f8cd3",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1550",
+        "uid": "16b69044-7c33-4728-a2e7-25603e9152dd"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-skills-lab-474321",
+      "source": {},
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:49Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-parallel-1201-215451-6a4e-2-dmw5m",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1548",
+        "uid": "82f51f3a-ef9c-4670-b0ff-37d538ba0502"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:49Z",
+      "message": "Container image \"skills-pairs:run-1201-215451-6a4e\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:49Z",
+        "name": "pairs-parallel-1201-215451-6a4e-2-dmw5m.18ed401158a81621",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1554",
+        "uid": "8c581441-1d8e-46a6-8c94-e14212ceaadd"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:49Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-parallel-1201-215451-6a4e-2-dmw5m",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1548",
+        "uid": "82f51f3a-ef9c-4670-b0ff-37d538ba0502"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:49Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:49Z",
+        "name": "pairs-parallel-1201-215451-6a4e-2-dmw5m.18ed40115c750a97",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1556",
+        "uid": "a8de7b7e-1ea8-4f3e-bc14-439270b81eea"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:49Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-parallel-1201-215451-6a4e-2-dmw5m",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1548",
+        "uid": "82f51f3a-ef9c-4670-b0ff-37d538ba0502"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:49Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:49Z",
+        "name": "pairs-parallel-1201-215451-6a4e-2-dmw5m.18ed40115f91d279",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1558",
+        "uid": "3f81c119-b6f3-40a5-b333-e3f75fe5d5a5"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "action": "Binding",
+      "apiVersion": "v1",
+      "eventTime": "2026-12-01T21:57:50.153744Z",
+      "firstTimestamp": null,
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "pairs-parallel-1201-215451-6a4e-3-r4wdd",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1560",
+        "uid": "22ffd16b-aa29-4f46-8d47-aae6c65b9c53"
+      },
+      "kind": "Event",
+      "lastTimestamp": null,
+      "message": "Successfully assigned skills-lab-474321/pairs-parallel-1201-215451-6a4e-3-r4wdd to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:50Z",
+        "name": "pairs-parallel-1201-215451-6a4e-3-r4wdd.18ed401177793a4c",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1564",
+        "uid": "8ce61b66-5dd1-4ac5-be8e-4251dcfb389b"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-skills-lab-474321",
+      "source": {},
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:51Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-parallel-1201-215451-6a4e-3-r4wdd",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1562",
+        "uid": "22ffd16b-aa29-4f46-8d47-aae6c65b9c53"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:51Z",
+      "message": "Container image \"skills-pairs:run-1201-215451-6a4e\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:51Z",
+        "name": "pairs-parallel-1201-215451-6a4e-3-r4wdd.18ed4011c05c2772",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1568",
+        "uid": "7dad6558-2242-4c97-a5d1-9b8878123196"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:51Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-parallel-1201-215451-6a4e-3-r4wdd",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1562",
+        "uid": "22ffd16b-aa29-4f46-8d47-aae6c65b9c53"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:51Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:51Z",
+        "name": "pairs-parallel-1201-215451-6a4e-3-r4wdd.18ed4011c4b2f4bf",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1570",
+        "uid": "4028b232-b118-4e2b-854d-beaf45e57eb4"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:51Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-parallel-1201-215451-6a4e-3-r4wdd",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1562",
+        "uid": "22ffd16b-aa29-4f46-8d47-aae6c65b9c53"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:51Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:51Z",
+        "name": "pairs-parallel-1201-215451-6a4e-3-r4wdd.18ed4011c7c7c492",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1571",
+        "uid": "57771523-2666-4326-be9d-4f93775abb58"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:40Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-parallel-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1511",
+        "uid": "6effb527-a866-47d3-b238-e7f121f3324e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:40Z",
+      "message": "Created pod: pairs-parallel-1201-215451-6a4e-0-cv4cw",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:40Z",
+        "name": "pairs-parallel-1201-215451-6a4e.18ed400f238e7898",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1515",
+        "uid": "4f513ead-087c-4852-b532-0817dce53917"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:40Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-parallel-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1511",
+        "uid": "6effb527-a866-47d3-b238-e7f121f3324e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:40Z",
+      "message": "Created pod: pairs-parallel-1201-215451-6a4e-1-m5kz2",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:40Z",
+        "name": "pairs-parallel-1201-215451-6a4e.18ed400f2464d49c",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1518",
+        "uid": "af21a6f0-54d2-45c5-a476-be6eaefdb10a"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:49Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-parallel-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1541",
+        "uid": "6effb527-a866-47d3-b238-e7f121f3324e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:49Z",
+      "message": "Created pod: pairs-parallel-1201-215451-6a4e-2-dmw5m",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:49Z",
+        "name": "pairs-parallel-1201-215451-6a4e.18ed40113a7dd326",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1547",
+        "uid": "7c93bc29-2f1d-4700-b34a-fcbe68dc8843"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:50Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-parallel-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1549",
+        "uid": "6effb527-a866-47d3-b238-e7f121f3324e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:50Z",
+      "message": "Created pod: pairs-parallel-1201-215451-6a4e-3-r4wdd",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:50Z",
+        "name": "pairs-parallel-1201-215451-6a4e.18ed401176b7a484",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1561",
+        "uid": "4d8716a2-d784-4bc4-9c8e-d77ddae2e24f"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:57:58Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-parallel-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1587",
+        "uid": "6effb527-a866-47d3-b238-e7f121f3324e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:57:58Z",
+      "message": "Job completed",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:57:58Z",
+        "name": "pairs-parallel-1201-215451-6a4e.18ed4013555f33ae",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1590",
+        "uid": "06e3a9c1-b9a7-42fb-9f25-6a4f9b30b226"
+      },
+      "reason": "Completed",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:21Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "pairs-profile-512-1201-053647-1575-xlszg",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "657",
+        "uid": "134b4dd8-8477-46ee-b782-89ba9b39c599"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:21Z",
+      "message": "Successfully assigned skills-lab-474321/pairs-profile-512-1201-053647-1575-xlszg to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:21Z",
+        "name": "pairs-profile-512-1201-053647-1575-xlszg.18ed0ad629a8db07",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "661",
+        "uid": "581c1aa1-757f-4c84-84dd-7a07065d1547"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:21Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-profile-512-1201-053647-1575-xlszg",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "658",
+        "uid": "134b4dd8-8477-46ee-b782-89ba9b39c599"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:21Z",
+      "message": "Container image \"skills-pairs:run-1201-053647-1575\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:21Z",
+        "name": "pairs-profile-512-1201-053647-1575-xlszg.18ed0ad6469266c0",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "663",
+        "uid": "cc850839-aab2-4050-937b-cd0707ce0e75"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:21Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-profile-512-1201-053647-1575-xlszg",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "658",
+        "uid": "134b4dd8-8477-46ee-b782-89ba9b39c599"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:21Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:21Z",
+        "name": "pairs-profile-512-1201-053647-1575-xlszg.18ed0ad64a39cc3e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "666",
+        "uid": "cd63dcf7-7125-46f5-b4c6-66ffe6f68bd6"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:21Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-profile-512-1201-053647-1575-xlszg",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "658",
+        "uid": "134b4dd8-8477-46ee-b782-89ba9b39c599"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:21Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:21Z",
+        "name": "pairs-profile-512-1201-053647-1575-xlszg.18ed0ad64d25dfb7",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "667",
+        "uid": "3b37decf-8cff-4951-bb46-2fcdb6df2df2"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:21Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-profile-512-1201-053647-1575",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "656",
+        "uid": "980242b0-06bd-460e-a15c-ee3dbbce0fda"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:21Z",
+      "message": "Created pod: pairs-profile-512-1201-053647-1575-xlszg",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:21Z",
+        "name": "pairs-profile-512-1201-053647-1575.18ed0ad6290f69a6",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "660",
+        "uid": "55091bf1-f5bd-45aa-aa69-26819faafe18"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:32Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-profile-512-1201-053647-1575",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "682",
+        "uid": "980242b0-06bd-460e-a15c-ee3dbbce0fda"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:32Z",
+      "message": "Job completed",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:32Z",
+        "name": "pairs-profile-512-1201-053647-1575.18ed0ad8be52c6c3",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "685",
+        "uid": "65ab3ee9-85ff-4d4e-8cd8-4be31fef94a4"
+      },
+      "reason": "Completed",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "action": "Binding",
+      "apiVersion": "v1",
+      "eventTime": "2026-12-01T21:56:26.554124Z",
+      "firstTimestamp": null,
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "pairs-profile-512-1201-215451-6a4e-9d2xz",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1405",
+        "uid": "de3ba90f-e74e-4089-a448-2d3e9a88c42c"
+      },
+      "kind": "Event",
+      "lastTimestamp": null,
+      "message": "Successfully assigned skills-lab-474321/pairs-profile-512-1201-215451-6a4e-9d2xz to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:26Z",
+        "name": "pairs-profile-512-1201-215451-6a4e-9d2xz.18ed3ffe008c5674",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1409",
+        "uid": "14a5d1ea-114f-403b-953a-b3bccbd8c1b3"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-skills-lab-474321",
+      "source": {},
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:56:27Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-profile-512-1201-215451-6a4e-9d2xz",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1407",
+        "uid": "de3ba90f-e74e-4089-a448-2d3e9a88c42c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:56:27Z",
+      "message": "Container image \"skills-pairs:run-1201-215451-6a4e\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:27Z",
+        "name": "pairs-profile-512-1201-215451-6a4e-9d2xz.18ed3ffe1c611746",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1411",
+        "uid": "e13fb315-6429-4e36-aa8e-3c149393bc13"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:56:27Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-profile-512-1201-215451-6a4e-9d2xz",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1407",
+        "uid": "de3ba90f-e74e-4089-a448-2d3e9a88c42c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:56:27Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:27Z",
+        "name": "pairs-profile-512-1201-215451-6a4e-9d2xz.18ed3ffe1fc811e3",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1413",
+        "uid": "e7db75e0-a8dd-4b6a-8062-3de7f4306c80"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:56:27Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-profile-512-1201-215451-6a4e-9d2xz",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1407",
+        "uid": "de3ba90f-e74e-4089-a448-2d3e9a88c42c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:56:27Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:27Z",
+        "name": "pairs-profile-512-1201-215451-6a4e-9d2xz.18ed3ffe22b81629",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1414",
+        "uid": "dcdebd7a-6ca9-4b6c-b4dd-56054190789b"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:56:26Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-profile-512-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1404",
+        "uid": "f511eedc-745d-409e-9f0c-17b5428d2ba3"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:56:26Z",
+      "message": "Created pod: pairs-profile-512-1201-215451-6a4e-9d2xz",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:26Z",
+        "name": "pairs-profile-512-1201-215451-6a4e.18ed3ffdffc89f49",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1406",
+        "uid": "7f5db8ce-c4da-4234-a0c5-79178381e6f3"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:56:36Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-profile-512-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1430",
+        "uid": "f511eedc-745d-409e-9f0c-17b5428d2ba3"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:56:36Z",
+      "message": "Job completed",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:36Z",
+        "name": "pairs-profile-512-1201-215451-6a4e.18ed40006c8412b6",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1433",
+        "uid": "9d09359a-69c2-4353-bbae-b2be0cadba61"
+      },
+      "reason": "Completed",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:36Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "pairs-tuned-1201-053647-1575-cz8x7",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "690",
+        "uid": "ff55381e-113c-4a2d-b020-4f06a681ef8c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:36Z",
+      "message": "Successfully assigned skills-lab-474321/pairs-tuned-1201-053647-1575-cz8x7 to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:36Z",
+        "name": "pairs-tuned-1201-053647-1575-cz8x7.18ed0ad9991dd1df",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "694",
+        "uid": "ffb62415-3101-4c78-b064-d91e3ce24d10"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:36Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-tuned-1201-053647-1575-cz8x7",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "691",
+        "uid": "ff55381e-113c-4a2d-b020-4f06a681ef8c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:36Z",
+      "message": "Container image \"skills-pairs:run-1201-053647-1575\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:36Z",
+        "name": "pairs-tuned-1201-053647-1575-cz8x7.18ed0ad9b54304bd",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "696",
+        "uid": "99c3a6e5-a692-42c7-8897-bcce1b7b749a"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:36Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-tuned-1201-053647-1575-cz8x7",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "691",
+        "uid": "ff55381e-113c-4a2d-b020-4f06a681ef8c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:36Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:36Z",
+        "name": "pairs-tuned-1201-053647-1575-cz8x7.18ed0ad9b92384df",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "698",
+        "uid": "510add4b-5a78-45e2-a3a3-770907598866"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:36Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-tuned-1201-053647-1575-cz8x7",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "691",
+        "uid": "ff55381e-113c-4a2d-b020-4f06a681ef8c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:36Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:36Z",
+        "name": "pairs-tuned-1201-053647-1575-cz8x7.18ed0ad9bbef9ca1",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "699",
+        "uid": "79718a24-576b-4156-b48a-57c0711b265a"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:36Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-tuned-1201-053647-1575",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "689",
+        "uid": "3fa09be9-eb9d-4472-a8fb-45aa65e50a17"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:36Z",
+      "message": "Created pod: pairs-tuned-1201-053647-1575-cz8x7",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:36Z",
+        "name": "pairs-tuned-1201-053647-1575.18ed0ad9987d6624",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "692",
+        "uid": "de50ebf0-f373-486f-a48e-7fe8133fdf93"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:42:46Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-tuned-1201-053647-1575",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "715",
+        "uid": "3fa09be9-eb9d-4472-a8fb-45aa65e50a17"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:42:46Z",
+      "message": "Job completed",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:42:46Z",
+        "name": "pairs-tuned-1201-053647-1575.18ed0adc02785a4f",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "718",
+        "uid": "10d7edc8-d7a5-4394-af12-7a47d3e5f442"
+      },
+      "reason": "Completed",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "action": "Binding",
+      "apiVersion": "v1",
+      "eventTime": "2026-12-01T21:56:39.107196Z",
+      "firstTimestamp": null,
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "pairs-tuned-1201-215451-6a4e-5nldx",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1439",
+        "uid": "2bb2d2c8-ea56-45ea-a4a4-d488911ae807"
+      },
+      "kind": "Event",
+      "lastTimestamp": null,
+      "message": "Successfully assigned skills-lab-474321/pairs-tuned-1201-215451-6a4e-5nldx to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:39Z",
+        "name": "pairs-tuned-1201-215451-6a4e-5nldx.18ed4000ecc4e688",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1443",
+        "uid": "edb6cee8-681b-4e5a-b5c0-962b2c813df1"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-skills-lab-474321",
+      "source": {},
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:56:39Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-tuned-1201-215451-6a4e-5nldx",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1440",
+        "uid": "2bb2d2c8-ea56-45ea-a4a4-d488911ae807"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:56:39Z",
+      "message": "Container image \"skills-pairs:run-1201-215451-6a4e\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:39Z",
+        "name": "pairs-tuned-1201-215451-6a4e-5nldx.18ed400108fcf3b6",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1445",
+        "uid": "e7868939-74e6-4c78-9bb5-f73230220408"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:56:39Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-tuned-1201-215451-6a4e-5nldx",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1440",
+        "uid": "2bb2d2c8-ea56-45ea-a4a4-d488911ae807"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:56:39Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:39Z",
+        "name": "pairs-tuned-1201-215451-6a4e-5nldx.18ed40010caef822",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1447",
+        "uid": "fe0b8884-93c3-4a8e-a963-63f2b79a9d75"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:56:39Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{pairs}",
+        "kind": "Pod",
+        "name": "pairs-tuned-1201-215451-6a4e-5nldx",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1440",
+        "uid": "2bb2d2c8-ea56-45ea-a4a4-d488911ae807"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:56:39Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:39Z",
+        "name": "pairs-tuned-1201-215451-6a4e-5nldx.18ed4001105c95f3",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1448",
+        "uid": "f4b35171-c987-4869-8864-818905f086c5"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:56:39Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-tuned-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1438",
+        "uid": "7e526caf-fb52-4040-abeb-54db558caf1d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:56:39Z",
+      "message": "Created pod: pairs-tuned-1201-215451-6a4e-5nldx",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:39Z",
+        "name": "pairs-tuned-1201-215451-6a4e.18ed4000ec1c9fec",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1441",
+        "uid": "45f74ee2-1ed1-41a4-b06b-75ac4f87b040"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:56:50Z",
+      "involvedObject": {
+        "apiVersion": "batch/v1",
+        "kind": "Job",
+        "name": "pairs-tuned-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1463",
+        "uid": "7e526caf-fb52-4040-abeb-54db558caf1d"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:56:50Z",
+      "message": "Job completed",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:56:50Z",
+        "name": "pairs-tuned-1201-215451-6a4e.18ed400376250dea",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1466",
+        "uid": "9e76f8fc-3a8a-44e3-b8f5-03911f0900f2"
+      },
+      "reason": "Completed",
+      "reportingComponent": "job-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "job-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "action": "Scheduling",
+      "apiVersion": "v1",
+      "eventTime": "2026-12-01T21:58:17.623128Z",
+      "firstTimestamp": null,
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "priority-high-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1655",
+        "uid": "923106a3-ef50-46ac-865a-0a5dc388eb85"
+      },
+      "kind": "Event",
+      "lastTimestamp": null,
+      "message": "0/1 nodes are available: 1 Insufficient cpu. preemption: found a potential placement for pod on node skills-lab-474321, preempting 1 victims",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:17Z",
+        "name": "priority-high-1201-215451-6a4e.18ed4017dcc6b295",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1656",
+        "uid": "2812c69d-2c62-466b-b5f6-2aee234faaba"
+      },
+      "reason": "FailedScheduling",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-skills-lab-474321",
+      "source": {},
+      "type": "Warning"
+    },
+    {
+      "action": "Binding",
+      "apiVersion": "v1",
+      "eventTime": "2026-12-01T21:58:17.675572Z",
+      "firstTimestamp": null,
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "priority-high-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1657",
+        "uid": "923106a3-ef50-46ac-865a-0a5dc388eb85"
+      },
+      "kind": "Event",
+      "lastTimestamp": null,
+      "message": "Successfully assigned skills-lab-474321/priority-high-1201-215451-6a4e to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:17Z",
+        "name": "priority-high-1201-215451-6a4e.18ed4017dfe6f1c1",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1665",
+        "uid": "cca7dc05-5418-4e7d-ac98-95e5101336c8"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-skills-lab-474321",
+      "source": {},
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:18Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{hold}",
+        "kind": "Pod",
+        "name": "priority-high-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1664",
+        "uid": "923106a3-ef50-46ac-865a-0a5dc388eb85"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:18Z",
+      "message": "Container image \"skills-pairs:run-1201-215451-6a4e\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:18Z",
+        "name": "priority-high-1201-215451-6a4e.18ed4017fc23ff56",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1667",
+        "uid": "e2b8758a-0460-499a-9752-93094c8dcc5b"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:18Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{hold}",
+        "kind": "Pod",
+        "name": "priority-high-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1664",
+        "uid": "923106a3-ef50-46ac-865a-0a5dc388eb85"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:18Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:18Z",
+        "name": "priority-high-1201-215451-6a4e.18ed4017fff3f26a",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1669",
+        "uid": "c930e04d-1f08-4514-a0f1-55f90ae411f5"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:18Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{hold}",
+        "kind": "Pod",
+        "name": "priority-high-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1664",
+        "uid": "923106a3-ef50-46ac-865a-0a5dc388eb85"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:18Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:18Z",
+        "name": "priority-high-1201-215451-6a4e.18ed4018032cf3ba",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1670",
+        "uid": "b1b7b8e4-cab2-4090-b12d-c660cb2a299b"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:20Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{hold}",
+        "kind": "Pod",
+        "name": "priority-high-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1664",
+        "uid": "923106a3-ef50-46ac-865a-0a5dc388eb85"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:20Z",
+      "message": "Stopping container hold",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:20Z",
+        "name": "priority-high-1201-215451-6a4e.18ed40188b6b0112",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1676",
+        "uid": "0c5ce941-8483-4c79-b8ce-86d32db17d9d"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "action": "Binding",
+      "apiVersion": "v1",
+      "eventTime": "2026-12-01T21:58:14.880277Z",
+      "firstTimestamp": null,
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "priority-low-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1643",
+        "uid": "2a8e5385-cd23-455d-98fb-ffe0761277e6"
+      },
+      "kind": "Event",
+      "lastTimestamp": null,
+      "message": "Successfully assigned skills-lab-474321/priority-low-1201-215451-6a4e to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:14Z",
+        "name": "priority-low-1201-215451-6a4e.18ed4017394a1fa7",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1645",
+        "uid": "810f2744-5e68-4f06-97fa-7744f0dfb6f5"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-skills-lab-474321",
+      "source": {},
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:15Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{hold}",
+        "kind": "Pod",
+        "name": "priority-low-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1644",
+        "uid": "2a8e5385-cd23-455d-98fb-ffe0761277e6"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:15Z",
+      "message": "Container image \"skills-pairs:run-1201-215451-6a4e\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:15Z",
+        "name": "priority-low-1201-215451-6a4e.18ed4017561ffc5c",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1648",
+        "uid": "e65d98f5-9b08-4539-8982-7db721144615"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:15Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{hold}",
+        "kind": "Pod",
+        "name": "priority-low-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1644",
+        "uid": "2a8e5385-cd23-455d-98fb-ffe0761277e6"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:15Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:15Z",
+        "name": "priority-low-1201-215451-6a4e.18ed40175986b60b",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1650",
+        "uid": "ad6b5b55-126c-47b1-82b0-2d938ab2123f"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:15Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{hold}",
+        "kind": "Pod",
+        "name": "priority-low-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1644",
+        "uid": "2a8e5385-cd23-455d-98fb-ffe0761277e6"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:15Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:15Z",
+        "name": "priority-low-1201-215451-6a4e.18ed40175ccb4805",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1651",
+        "uid": "e640e6c3-6192-4d42-bb3c-c24af3ec6c81"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:58:17Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{hold}",
+        "kind": "Pod",
+        "name": "priority-low-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1644",
+        "uid": "2a8e5385-cd23-455d-98fb-ffe0761277e6"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:58:17Z",
+      "message": "Stopping container hold",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:17Z",
+        "name": "priority-low-1201-215451-6a4e.18ed4017de4b1c33",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1661",
+        "uid": "4c8104e4-8fca-4ae8-b524-336538c8e693"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "action": "Preempting",
+      "apiVersion": "v1",
+      "eventTime": "2026-12-01T21:58:17.658956Z",
+      "firstTimestamp": null,
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "priority-low-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1652",
+        "uid": "2a8e5385-cd23-455d-98fb-ffe0761277e6"
+      },
+      "kind": "Event",
+      "lastTimestamp": null,
+      "message": "Preempted by pod 923106a3-ef50-46ac-865a-0a5dc388eb85 on node skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:58:17Z",
+        "name": "priority-low-1201-215451-6a4e.18ed4017dee9981d",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1663",
+        "uid": "fcfddd8c-0042-43ac-a3cd-ee6b5e27bd5c"
+      },
+      "reason": "Preempted",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-skills-lab-474321",
+      "source": {},
+      "type": "Normal"
+    },
+    {
+      "action": "Binding",
+      "apiVersion": "v1",
+      "eventTime": "2026-12-01T21:55:24.433908Z",
+      "firstTimestamp": null,
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "rustfs-55c8945d7f-7m8bw",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1280",
+        "uid": "95058265-0344-48f3-94a0-3648115e2838"
+      },
+      "kind": "Event",
+      "lastTimestamp": null,
+      "message": "Successfully assigned skills-lab-474321/rustfs-55c8945d7f-7m8bw to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:24Z",
+        "name": "rustfs-55c8945d7f-7m8bw.18ed3fef89e50f47",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1287",
+        "uid": "04894fb6-6183-44b2-ab56-5678d209c8fa"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-skills-lab-474321",
+      "source": {},
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:55:24Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{directories}",
+        "kind": "Pod",
+        "name": "rustfs-55c8945d7f-7m8bw",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1282",
+        "uid": "95058265-0344-48f3-94a0-3648115e2838"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:55:24Z",
+      "message": "Container image \"skills-pairs:run-1201-215451-6a4e\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:24Z",
+        "name": "rustfs-55c8945d7f-7m8bw.18ed3fefa7ee7916",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1296",
+        "uid": "f0c72757-f21b-49df-af46-a5fd59d35eb8"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:55:24Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{directories}",
+        "kind": "Pod",
+        "name": "rustfs-55c8945d7f-7m8bw",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1282",
+        "uid": "95058265-0344-48f3-94a0-3648115e2838"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:55:24Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:24Z",
+        "name": "rustfs-55c8945d7f-7m8bw.18ed3fefab616c26",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1298",
+        "uid": "580b9af0-2911-4057-a7bf-7179b3e5fc4c"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:55:25Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{directories}",
+        "kind": "Pod",
+        "name": "rustfs-55c8945d7f-7m8bw",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1282",
+        "uid": "95058265-0344-48f3-94a0-3648115e2838"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:55:25Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:25Z",
+        "name": "rustfs-55c8945d7f-7m8bw.18ed3fefae323371",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1299",
+        "uid": "c51fb695-b84e-43c8-9986-cf9e77dc92b1"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:55:25Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{rustfs}",
+        "kind": "Pod",
+        "name": "rustfs-55c8945d7f-7m8bw",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1282",
+        "uid": "95058265-0344-48f3-94a0-3648115e2838"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:55:25Z",
+      "message": "Container image \"rustfs/rustfs:1.0.4\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:25Z",
+        "name": "rustfs-55c8945d7f-7m8bw.18ed3fefd3b87b72",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1304",
+        "uid": "121f4f65-b87f-443e-923c-eb5f7eec4f66"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:55:25Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{rustfs}",
+        "kind": "Pod",
+        "name": "rustfs-55c8945d7f-7m8bw",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1282",
+        "uid": "95058265-0344-48f3-94a0-3648115e2838"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:55:25Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:25Z",
+        "name": "rustfs-55c8945d7f-7m8bw.18ed3fefd7eef420",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1306",
+        "uid": "5ddb2b49-e78b-4745-af51-f75e3c54b0b7"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:55:25Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{rustfs}",
+        "kind": "Pod",
+        "name": "rustfs-55c8945d7f-7m8bw",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1282",
+        "uid": "95058265-0344-48f3-94a0-3648115e2838"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:55:25Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:25Z",
+        "name": "rustfs-55c8945d7f-7m8bw.18ed3fefdb761632",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1308",
+        "uid": "c1efadb2-81ba-4533-a7e0-aeac3c999506"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:55:24Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "rustfs-55c8945d7f",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1276",
+        "uid": "6eaa06d6-8fcc-41c3-9f58-ca2121fc4e5a"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:55:24Z",
+      "message": "Created pod: rustfs-55c8945d7f-7m8bw",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:24Z",
+        "name": "rustfs-55c8945d7f.18ed3fef88e24c53",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1284",
+        "uid": "062153bc-4110-4b6a-a372-f950c4702677"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:09Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "rustfs-757674b888-v66tv",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "529",
+        "uid": "073f2242-e8b9-4141-895f-51c695ad8e9e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:09Z",
+      "message": "Successfully assigned skills-lab-474321/rustfs-757674b888-v66tv to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:09Z",
+        "name": "rustfs-757674b888-v66tv.18ed0ac58b43bed8",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "537",
+        "uid": "cbfc30ad-cbc9-4c9d-b60b-df120eea0ba2"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:10Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{directories}",
+        "kind": "Pod",
+        "name": "rustfs-757674b888-v66tv",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "532",
+        "uid": "073f2242-e8b9-4141-895f-51c695ad8e9e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:10Z",
+      "message": "Container image \"skills-pairs:run-1201-053647-1575\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:10Z",
+        "name": "rustfs-757674b888-v66tv.18ed0ac5b45fac46",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "541",
+        "uid": "9b227677-99ed-4bfc-9806-7d844e6e50ef"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:10Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{directories}",
+        "kind": "Pod",
+        "name": "rustfs-757674b888-v66tv",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "532",
+        "uid": "073f2242-e8b9-4141-895f-51c695ad8e9e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:10Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:10Z",
+        "name": "rustfs-757674b888-v66tv.18ed0ac5bb46c33c",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "543",
+        "uid": "4344079e-15bd-4b5c-9a71-535a94936424"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:10Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{directories}",
+        "kind": "Pod",
+        "name": "rustfs-757674b888-v66tv",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "532",
+        "uid": "073f2242-e8b9-4141-895f-51c695ad8e9e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:10Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:10Z",
+        "name": "rustfs-757674b888-v66tv.18ed0ac5c185e879",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "544",
+        "uid": "af5c48ee-6d86-472b-b8c9-722f74767ad1"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:13Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{rustfs}",
+        "kind": "Pod",
+        "name": "rustfs-757674b888-v66tv",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "532",
+        "uid": "073f2242-e8b9-4141-895f-51c695ad8e9e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:13Z",
+      "message": "Pulling image \"rustfs/rustfs:1.0.4\"",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:13Z",
+        "name": "rustfs-757674b888-v66tv.18ed0ac649e8bb97",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "557",
+        "uid": "afe3c982-e45a-4e50-97f5-445e95891aa0"
+      },
+      "reason": "Pulling",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:43Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{rustfs}",
+        "kind": "Pod",
+        "name": "rustfs-757674b888-v66tv",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "532",
+        "uid": "073f2242-e8b9-4141-895f-51c695ad8e9e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:43Z",
+      "message": "Successfully pulled image \"rustfs/rustfs:1.0.4\" in 30.121s (30.121s including waiting). Image size: 115075740 bytes.",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:43Z",
+        "name": "rustfs-757674b888-v66tv.18ed0acd4d3a9028",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "591",
+        "uid": "c726f481-8ce0-4005-8839-ac1c3124d2a3"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:43Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{rustfs}",
+        "kind": "Pod",
+        "name": "rustfs-757674b888-v66tv",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "532",
+        "uid": "073f2242-e8b9-4141-895f-51c695ad8e9e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:43Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:43Z",
+        "name": "rustfs-757674b888-v66tv.18ed0acd5e6cb211",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "592",
+        "uid": "c68e79f6-b849-4c55-a95e-9065e98952a0"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:43Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{rustfs}",
+        "kind": "Pod",
+        "name": "rustfs-757674b888-v66tv",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "532",
+        "uid": "073f2242-e8b9-4141-895f-51c695ad8e9e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:43Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:43Z",
+        "name": "rustfs-757674b888-v66tv.18ed0acd6345d10e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "593",
+        "uid": "b8d4a635-2b19-4c55-92e8-2cfd0ae48e4d"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:48:16Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "rustfs-757674b888-v66tv",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "602",
+        "uid": "073f2242-e8b9-4141-895f-51c695ad8e9e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:48:16Z",
+      "message": "Pod sandbox changed, it will be killed and re-created.",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:48:22Z",
+        "name": "rustfs-757674b888-v66tv.18ed3f8bf8e0a229",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "844",
+        "uid": "8dc6fcef-b199-4c5f-a9e4-41164ae37901"
+      },
+      "reason": "SandboxChanged",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:48:17Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{directories}",
+        "kind": "Pod",
+        "name": "rustfs-757674b888-v66tv",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "602",
+        "uid": "073f2242-e8b9-4141-895f-51c695ad8e9e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:48:17Z",
+      "message": "Container image \"skills-pairs:run-1201-053647-1575\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:48:22Z",
+        "name": "rustfs-757674b888-v66tv.18ed3f8c24c73456",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "852",
+        "uid": "70cc97fc-c5a5-4be1-ae33-256e325134a2"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:48:18Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{directories}",
+        "kind": "Pod",
+        "name": "rustfs-757674b888-v66tv",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "602",
+        "uid": "073f2242-e8b9-4141-895f-51c695ad8e9e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:48:18Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:48:22Z",
+        "name": "rustfs-757674b888-v66tv.18ed3f8c409a4125",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "859",
+        "uid": "cbaa58c0-1ff8-4569-9b7e-faa398c5545c"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:48:18Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.initContainers{directories}",
+        "kind": "Pod",
+        "name": "rustfs-757674b888-v66tv",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "602",
+        "uid": "073f2242-e8b9-4141-895f-51c695ad8e9e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:48:18Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:48:22Z",
+        "name": "rustfs-757674b888-v66tv.18ed3f8c4e76b03d",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "863",
+        "uid": "a3db0ce0-1eee-47ce-a61f-f1c89178a26d"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:48:18Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{rustfs}",
+        "kind": "Pod",
+        "name": "rustfs-757674b888-v66tv",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "602",
+        "uid": "073f2242-e8b9-4141-895f-51c695ad8e9e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:48:18Z",
+      "message": "Container image \"rustfs/rustfs:1.0.4\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:48:22Z",
+        "name": "rustfs-757674b888-v66tv.18ed3f8c665859f3",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "865",
+        "uid": "9109ffe2-82c8-47d8-89d9-fa302c5c4790"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:48:18Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{rustfs}",
+        "kind": "Pod",
+        "name": "rustfs-757674b888-v66tv",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "602",
+        "uid": "073f2242-e8b9-4141-895f-51c695ad8e9e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:48:18Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:48:22Z",
+        "name": "rustfs-757674b888-v66tv.18ed3f8c6981d64f",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "867",
+        "uid": "37cce265-b661-47c6-b08f-201429e2d3d4"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:48:18Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{rustfs}",
+        "kind": "Pod",
+        "name": "rustfs-757674b888-v66tv",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "602",
+        "uid": "073f2242-e8b9-4141-895f-51c695ad8e9e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:48:18Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:48:22Z",
+        "name": "rustfs-757674b888-v66tv.18ed3f8c6e5c6d1a",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "868",
+        "uid": "dd786826-3864-408f-8908-659e112a0049"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:55:23Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{rustfs}",
+        "kind": "Pod",
+        "name": "rustfs-757674b888-v66tv",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "602",
+        "uid": "073f2242-e8b9-4141-895f-51c695ad8e9e"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:55:23Z",
+      "message": "Stopping container rustfs",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:23Z",
+        "name": "rustfs-757674b888-v66tv.18ed3fef6a6b8671",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1267",
+        "uid": "dfc4dc8d-36b3-4645-a3be-6212a909649c"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:09Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "rustfs-757674b888",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "526",
+        "uid": "d7e6f59e-8b44-4660-9a0c-5fd83feb0052"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:09Z",
+      "message": "Created pod: rustfs-757674b888-v66tv",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:09Z",
+        "name": "rustfs-757674b888.18ed0ac589ac7154",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "534",
+        "uid": "d4cbd002-02d8-4a59-bf28-5eb0e5c5b869"
+      },
+      "reason": "SuccessfulCreate",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:55:23Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "ReplicaSet",
+        "name": "rustfs-757674b888",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1260",
+        "uid": "d7e6f59e-8b44-4660-9a0c-5fd83feb0052"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:55:23Z",
+      "message": "Deleted pod: rustfs-757674b888-v66tv",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:23Z",
+        "name": "rustfs-757674b888.18ed3fef6a5fcc5e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1264",
+        "uid": "c6710416-8910-4f60-b0a3-7e0e096db059"
+      },
+      "reason": "SuccessfulDelete",
+      "reportingComponent": "replicaset-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "replicaset-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 2,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:09Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "PersistentVolumeClaim",
+        "name": "rustfs-data",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "508",
+        "uid": "f3257b2b-d4df-459a-8c82-7d9d898ecc2c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:09Z",
+      "message": "Waiting for a volume to be created either by the external provisioner 'k8s.io/minikube-hostpath' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:09Z",
+        "name": "rustfs-data.18ed0ac565ca754b",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "515",
+        "uid": "04fa6437-43d5-4840-9e78-d15460aec995"
+      },
+      "reason": "ExternalProvisioning",
+      "reportingComponent": "persistentvolume-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "persistentvolume-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:09Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "PersistentVolumeClaim",
+        "name": "rustfs-data",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "508",
+        "uid": "f3257b2b-d4df-459a-8c82-7d9d898ecc2c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:09Z",
+      "message": "External provisioner is provisioning volume for claim \"skills-lab-474321/rustfs-data\"",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:09Z",
+        "name": "rustfs-data.18ed0ac566158564",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "511",
+        "uid": "0fa4a71e-1000-47e3-852f-0ad17af230ce"
+      },
+      "reason": "Provisioning",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "k8s.io/minikube-hostpath_skills-lab-474321_d687a850-1828-42cf-8385-182372440c6f"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:09Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "PersistentVolumeClaim",
+        "name": "rustfs-data",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "508",
+        "uid": "f3257b2b-d4df-459a-8c82-7d9d898ecc2c"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:09Z",
+      "message": "Successfully provisioned volume pvc-f3257b2b-d4df-459a-8c82-7d9d898ecc2c",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:09Z",
+        "name": "rustfs-data.18ed0ac566dbf8d6",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "514",
+        "uid": "59756176-0a68-43b7-816d-b1521497a0b3"
+      },
+      "reason": "ProvisioningSucceeded",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "k8s.io/minikube-hostpath_skills-lab-474321_d687a850-1828-42cf-8385-182372440c6f"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:09Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "rustfs",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "524",
+        "uid": "64779cd9-9f80-4a53-a626-a5a59c38f701"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:09Z",
+      "message": "Scaled up replica set rustfs-757674b888 from 0 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:09Z",
+        "name": "rustfs.18ed0ac58658acfa",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "527",
+        "uid": "1ddc6e55-c252-4139-aeee-a74b0bf629ca"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:55:23Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "rustfs",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1259",
+        "uid": "64779cd9-9f80-4a53-a626-a5a59c38f701"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:55:23Z",
+      "message": "Scaled down replica set rustfs-757674b888 from 1 to 0",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:23Z",
+        "name": "rustfs.18ed3fef68bbe9a0",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1262",
+        "uid": "22c7cbe6-478f-47dd-9d74-a304b07ba9ec"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:55:24Z",
+      "involvedObject": {
+        "apiVersion": "apps/v1",
+        "kind": "Deployment",
+        "name": "rustfs",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1272",
+        "uid": "64779cd9-9f80-4a53-a626-a5a59c38f701"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:55:24Z",
+      "message": "Scaled up replica set rustfs-55c8945d7f from 0 to 1",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:24Z",
+        "name": "rustfs.18ed3fef879e5c4f",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1277",
+        "uid": "0c9f35c7-6e71-427a-a343-6d4e0acf4eb9"
+      },
+      "reason": "ScalingReplicaSet",
+      "reportingComponent": "deployment-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "deployment-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:12Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "transfer-1201-053647-1575",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "548",
+        "uid": "123c3ef5-566f-4b77-a46e-cc34e26de032"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:12Z",
+      "message": "Successfully assigned skills-lab-474321/transfer-1201-053647-1575 to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:12Z",
+        "name": "transfer-1201-053647-1575.18ed0ac62a5aecbd",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "552",
+        "uid": "71b6b4ef-778b-4b15-9068-ea1799948b04"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "",
+      "source": {
+        "component": "default-scheduler"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:13Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{transfer}",
+        "kind": "Pod",
+        "name": "transfer-1201-053647-1575",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "551",
+        "uid": "123c3ef5-566f-4b77-a46e-cc34e26de032"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:13Z",
+      "message": "Container image \"skills-pairs:run-1201-053647-1575\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:13Z",
+        "name": "transfer-1201-053647-1575.18ed0ac649e2fa16",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "555",
+        "uid": "1072f25c-eb12-4d8f-a501-70e46cbf0cdb"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:13Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{transfer}",
+        "kind": "Pod",
+        "name": "transfer-1201-053647-1575",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "551",
+        "uid": "123c3ef5-566f-4b77-a46e-cc34e26de032"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:13Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:13Z",
+        "name": "transfer-1201-053647-1575.18ed0ac64fd6ccd1",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "559",
+        "uid": "1752dbd7-a3a8-473d-9bed-1acdcad13b87"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:13Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{transfer}",
+        "kind": "Pod",
+        "name": "transfer-1201-053647-1575",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "551",
+        "uid": "123c3ef5-566f-4b77-a46e-cc34e26de032"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:13Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:13Z",
+        "name": "transfer-1201-053647-1575.18ed0ac6540c54ba",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "560",
+        "uid": "bc81c40a-8f96-4ab8-bf11-0ed1aec93d3e"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:48:16Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "transfer-1201-053647-1575",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "707",
+        "uid": "123c3ef5-566f-4b77-a46e-cc34e26de032"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:48:16Z",
+      "message": "Pod sandbox changed, it will be killed and re-created.",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:48:22Z",
+        "name": "transfer-1201-053647-1575.18ed3f8bf887aaa0",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "842",
+        "uid": "be6d643c-f2f2-4508-b9ef-7d74221b4fca"
+      },
+      "reason": "SandboxChanged",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:48:17Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{transfer}",
+        "kind": "Pod",
+        "name": "transfer-1201-053647-1575",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "707",
+        "uid": "123c3ef5-566f-4b77-a46e-cc34e26de032"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:48:17Z",
+      "message": "Container image \"skills-pairs:run-1201-053647-1575\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:48:22Z",
+        "name": "transfer-1201-053647-1575.18ed3f8c2485f67c",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "851",
+        "uid": "e25a6404-e92a-47c5-bea8-d60857818238"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:48:17Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{transfer}",
+        "kind": "Pod",
+        "name": "transfer-1201-053647-1575",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "707",
+        "uid": "123c3ef5-566f-4b77-a46e-cc34e26de032"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:48:17Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:48:22Z",
+        "name": "transfer-1201-053647-1575.18ed3f8c3e73f70c",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "858",
+        "uid": "93d844cc-c650-416e-aa83-e58c7b31c7a0"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:48:18Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{transfer}",
+        "kind": "Pod",
+        "name": "transfer-1201-053647-1575",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "707",
+        "uid": "123c3ef5-566f-4b77-a46e-cc34e26de032"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:48:18Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:48:22Z",
+        "name": "transfer-1201-053647-1575.18ed3f8c4e773447",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "864",
+        "uid": "66786849-716a-4a68-85eb-aa7dc62bad95"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:55:24Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{transfer}",
+        "kind": "Pod",
+        "name": "transfer-1201-053647-1575",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "707",
+        "uid": "123c3ef5-566f-4b77-a46e-cc34e26de032"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:55:24Z",
+      "message": "Stopping container transfer",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:24Z",
+        "name": "transfer-1201-053647-1575.18ed3fef9a836f63",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1293",
+        "uid": "ca9d1a5f-9e5a-42c6-8530-56fd1b0727db"
+      },
+      "reason": "Killing",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "action": "Binding",
+      "apiVersion": "v1",
+      "eventTime": "2026-12-01T21:55:56.271359Z",
+      "firstTimestamp": null,
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "Pod",
+        "name": "transfer-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1347",
+        "uid": "dee91b5b-c101-4429-8465-a05a28c0602b"
+      },
+      "kind": "Event",
+      "lastTimestamp": null,
+      "message": "Successfully assigned skills-lab-474321/transfer-1201-215451-6a4e to skills-lab-474321",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:56Z",
+        "name": "transfer-1201-215451-6a4e.18ed3ff6f38e0141",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1350",
+        "uid": "b3d74732-4a7d-4b57-867c-9fe8867d566d"
+      },
+      "reason": "Scheduled",
+      "reportingComponent": "default-scheduler",
+      "reportingInstance": "default-scheduler-skills-lab-474321",
+      "source": {},
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:55:56Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{transfer}",
+        "kind": "Pod",
+        "name": "transfer-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1349",
+        "uid": "dee91b5b-c101-4429-8465-a05a28c0602b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:55:56Z",
+      "message": "Container image \"skills-pairs:run-1201-215451-6a4e\" already present on machine and can be accessed by the pod",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:56Z",
+        "name": "transfer-1201-215451-6a4e.18ed3ff70f5e5b2a",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1353",
+        "uid": "202b3beb-bef2-4c04-89ef-7304ff865ab8"
+      },
+      "reason": "Pulled",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:55:56Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{transfer}",
+        "kind": "Pod",
+        "name": "transfer-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1349",
+        "uid": "dee91b5b-c101-4429-8465-a05a28c0602b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:55:56Z",
+      "message": "Container created",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:56Z",
+        "name": "transfer-1201-215451-6a4e.18ed3ff71360a359",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1355",
+        "uid": "eb39282e-beb2-4463-b0e7-145ffa1e36bf"
+      },
+      "reason": "Created",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T21:55:56Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "fieldPath": "spec.containers{transfer}",
+        "kind": "Pod",
+        "name": "transfer-1201-215451-6a4e",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1349",
+        "uid": "dee91b5b-c101-4429-8465-a05a28c0602b"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T21:55:56Z",
+      "message": "Container started",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T21:55:56Z",
+        "name": "transfer-1201-215451-6a4e.18ed3ff716ce8a03",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "1356",
+        "uid": "9573d609-b542-4c1c-8e61-e83521f96fa3"
+      },
+      "reason": "Started",
+      "reportingComponent": "kubelet",
+      "reportingInstance": "skills-lab-474321",
+      "source": {
+        "component": "kubelet",
+        "host": "skills-lab-474321"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:09Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "PersistentVolumeClaim",
+        "name": "work",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "499",
+        "uid": "b30c8395-3c26-4907-949d-191c69bf9620"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:09Z",
+      "message": "Waiting for a volume to be created either by the external provisioner 'k8s.io/minikube-hostpath' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:09Z",
+        "name": "work.18ed0ac55db23799",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "502",
+        "uid": "12407314-06a5-41cc-9335-0ee3d2113a6a"
+      },
+      "reason": "ExternalProvisioning",
+      "reportingComponent": "persistentvolume-controller",
+      "reportingInstance": "",
+      "source": {
+        "component": "persistentvolume-controller"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:09Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "PersistentVolumeClaim",
+        "name": "work",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "499",
+        "uid": "b30c8395-3c26-4907-949d-191c69bf9620"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:09Z",
+      "message": "External provisioner is provisioning volume for claim \"skills-lab-474321/work\"",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:09Z",
+        "name": "work.18ed0ac55db3b929",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "503",
+        "uid": "a4720fa2-0801-4311-b0a5-6465adac439c"
+      },
+      "reason": "Provisioning",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "k8s.io/minikube-hostpath_skills-lab-474321_d687a850-1828-42cf-8385-182372440c6f"
+      },
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "v1",
+      "count": 1,
+      "eventTime": null,
+      "firstTimestamp": "2026-12-01T05:41:09Z",
+      "involvedObject": {
+        "apiVersion": "v1",
+        "kind": "PersistentVolumeClaim",
+        "name": "work",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "499",
+        "uid": "b30c8395-3c26-4907-949d-191c69bf9620"
+      },
+      "kind": "Event",
+      "lastTimestamp": "2026-12-01T05:41:09Z",
+      "message": "Successfully provisioned volume pvc-b30c8395-3c26-4907-949d-191c69bf9620",
+      "metadata": {
+        "creationTimestamp": "2026-12-01T05:41:09Z",
+        "name": "work.18ed0ac55f70b408",
+        "namespace": "skills-lab-474321",
+        "resourceVersion": "506",
+        "uid": "41628051-cfff-4514-9101-eaee3ab924a7"
+      },
+      "reason": "ProvisioningSucceeded",
+      "reportingComponent": "",
+      "reportingInstance": "",
+      "source": {
+        "component": "k8s.io/minikube-hostpath_skills-lab-474321_d687a850-1828-42cf-8385-182372440c6f"
+      },
+      "type": "Normal"
+    }
+  ],
+  "kind": "List",
+  "metadata": {
+    "resourceVersion": ""
+  }
+}

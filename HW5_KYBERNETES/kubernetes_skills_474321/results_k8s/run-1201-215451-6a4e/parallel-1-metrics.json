@@ -1,0 +1,9 @@
+{
+  "label": "parallel",
+  "exit_code": 0,
+  "seconds": 5.8528474060000235,
+  "cgroup_peak_bytes": 329363456,
+  "cgroup_counter": "/sys/fs/cgroup/memory.peak",
+  "child_maxrss_kib": 109856,
+  "note": "cgroup includes wrapper, child, charged cache and kernel memory"
+}

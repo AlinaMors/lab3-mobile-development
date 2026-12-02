@@ -1,0 +1,16 @@
+# A second copy exceeds requests.cpu: 400m + 400m > 700m.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: quota-first
+  namespace: skills-quota-474321
+spec:
+  restartPolicy: Never
+  containers:
+    - name: hold
+      image: skills-pairs:lab
+      imagePullPolicy: Never
+      command: [python, -c, 'import time; time.sleep(600)']
+      resources:
+        requests: {cpu: 400m, memory: 32Mi}
+        limits: {cpu: 500m, memory: 64Mi}

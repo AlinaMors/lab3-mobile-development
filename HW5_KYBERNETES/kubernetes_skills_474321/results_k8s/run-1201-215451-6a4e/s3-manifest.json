@@ -1,0 +1,38 @@
+{
+  "run_id": "run-1201-215451-6a4e",
+  "source_sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65",
+  "source_bytes": 847619384,
+  "source_key": "it_vacancies_2024.csv",
+  "download_verified": true,
+  "total_rows": 229388,
+  "parts": [
+    {
+      "index": 0,
+      "rows": 57347,
+      "sha256": "ce823fb0308033b4dceeebe2ff0f2c32b259c27a395f40ffffda834f3d426886",
+      "bytes": 210424605,
+      "key": "k8s/run-1201-215451-6a4e/shards/part-000.csv"
+    },
+    {
+      "index": 1,
+      "rows": 57347,
+      "sha256": "5fb4baacf92e424f7f244ee981d53f460821c42d4d4cd6d336645b83fb546bb0",
+      "bytes": 210224414,
+      "key": "k8s/run-1201-215451-6a4e/shards/part-001.csv"
+    },
+    {
+      "index": 2,
+      "rows": 57347,
+      "sha256": "8cca4b733041e1df4afcef9f4d34bc951c49fd4437bf6d2e2e9e36ca43ab9cd0",
+      "bytes": 212035661,
+      "key": "k8s/run-1201-215451-6a4e/shards/part-002.csv"
+    },
+    {
+      "index": 3,
+      "rows": 57347,
+      "sha256": "dedec3b506897588e3a30d5a5da032aac4349386ba484928b71f06b9a4ea5aef",
+      "bytes": 215164762,
+      "key": "k8s/run-1201-215451-6a4e/shards/part-003.csv"
+    }
+  ]
+}

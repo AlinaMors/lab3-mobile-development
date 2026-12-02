@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: skills-quota-474321
+---
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: training-quota
+  namespace: skills-quota-474321
+spec:
+  hard:
+    requests.cpu: 700m
+    limits.cpu: 1500m
+    requests.memory: 256Mi
+    limits.memory: 512Mi
+    pods: '4'

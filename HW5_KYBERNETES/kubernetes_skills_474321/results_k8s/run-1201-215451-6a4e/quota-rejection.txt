@@ -1,0 +1,1 @@
+Error from server (Forbidden): error when creating "P:\\ДИНАСТИЯ_итмо\\инженерия данных\\kubernetes_skills_474321\\results_k8s\\run-1201-215451-6a4e\\manifests\\quota-second.yaml": pods "quota-second-1201-215451-6a4e" is forbidden: exceeded quota: training-quota, requested: requests.cpu=400m, used: requests.cpu=400m, limited: requests.cpu=700m

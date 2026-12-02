@@ -1,0 +1,9 @@
+*
+!common.py
+!requirements_kubernetes.txt
+!kube_lab
+!kube_lab/**
+!reference
+!reference/**
+**/__pycache__/
+**/*.pyc

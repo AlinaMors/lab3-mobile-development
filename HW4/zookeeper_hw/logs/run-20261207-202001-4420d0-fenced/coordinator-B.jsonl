@@ -1,0 +1,15 @@
+{"time": "2026-12-07T17:21:32.896921+00:00", "event": "starting", "coordinator": "B", "fencing": true, "session_timeout_seconds": 10, "parts": 12}
+{"time": "2026-12-07T17:21:32.920324+00:00", "event": "standby", "coordinator": "B", "fencing": true, "message": "ожидает лидера"}
+{"time": "2026-12-07T17:21:41.189952+00:00", "event": "became_leader", "coordinator": "B", "fencing": true, "epoch": 2, "message": "стал лидером"}
+{"time": "2026-12-07T17:21:41.205132+00:00", "event": "checkpoint_loaded", "coordinator": "B", "fencing": true, "next_part": 3, "rows": 60000, "message": "продолжил с чекпоинта"}
+{"time": "2026-12-07T17:21:41.531731+00:00", "event": "checkpoint_saved", "coordinator": "B", "fencing": true, "next_part": 4, "rows": 80000, "epoch": 2}
+{"time": "2026-12-07T17:21:42.295343+00:00", "event": "checkpoint_saved", "coordinator": "B", "fencing": true, "next_part": 5, "rows": 100000, "epoch": 2}
+{"time": "2026-12-07T17:21:43.063539+00:00", "event": "checkpoint_saved", "coordinator": "B", "fencing": true, "next_part": 6, "rows": 120000, "epoch": 2}
+{"time": "2026-12-07T17:21:43.833677+00:00", "event": "checkpoint_saved", "coordinator": "B", "fencing": true, "next_part": 7, "rows": 140000, "epoch": 2}
+{"time": "2026-12-07T17:21:44.647548+00:00", "event": "checkpoint_saved", "coordinator": "B", "fencing": true, "next_part": 8, "rows": 160000, "epoch": 2}
+{"time": "2026-12-07T17:21:45.462367+00:00", "event": "checkpoint_saved", "coordinator": "B", "fencing": true, "next_part": 9, "rows": 180000, "epoch": 2}
+{"time": "2026-12-07T17:21:46.260671+00:00", "event": "checkpoint_saved", "coordinator": "B", "fencing": true, "next_part": 10, "rows": 200000, "epoch": 2}
+{"time": "2026-12-07T17:21:47.080191+00:00", "event": "checkpoint_saved", "coordinator": "B", "fencing": true, "next_part": 11, "rows": 220000, "epoch": 2}
+{"time": "2026-12-07T17:21:47.834248+00:00", "event": "checkpoint_saved", "coordinator": "B", "fencing": true, "next_part": 12, "rows": 229388, "epoch": 2}
+{"time": "2026-12-07T17:21:48.414850+00:00", "event": "verified", "coordinator": "B", "fencing": true, "summary": {"rows": 229388, "selected": 3713, "with_skills": 2743, "max_skills": 28, "unique_pairs": 11950, "pair_occurrences": 46696}, "all_pairs_equal": true}
+{"time": "2026-12-07T17:21:48.524537+00:00", "event": "published", "coordinator": "B", "fencing": true, "epoch": 2, "result_version": 1, "result": {"coordinator": "B", "epoch": 2, "file": "result-B-e2.csv", "sha256": "bb851f5ba339daf1af09183b0f060263a737137d98227e4b4e72452285d232ff", "summary": {"rows": 229388, "selected": 3713, "with_skills": 2743, "max_skills": 28, "unique_pairs": 11950, "pair_occurrences": 46696}}, "message": "записал результат"}

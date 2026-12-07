@@ -1,0 +1,10 @@
+{"time": "2026-12-07T17:20:38.324469+00:00", "event": "starting", "coordinator": "A", "fencing": false, "session_timeout_seconds": 10, "parts": 12}
+{"time": "2026-12-07T17:20:38.359373+00:00", "event": "became_leader", "coordinator": "A", "fencing": false, "epoch": 1, "message": "стал лидером"}
+{"time": "2026-12-07T17:20:38.363814+00:00", "event": "checkpoint_loaded", "coordinator": "A", "fencing": false, "next_part": 0, "rows": 0, "message": "начал с нуля"}
+{"time": "2026-12-07T17:20:38.587425+00:00", "event": "checkpoint_saved", "coordinator": "A", "fencing": false, "next_part": 1, "rows": 20000, "epoch": 1}
+{"time": "2026-12-07T17:20:39.307304+00:00", "event": "checkpoint_saved", "coordinator": "A", "fencing": false, "next_part": 2, "rows": 40000, "epoch": 1}
+{"time": "2026-12-07T17:20:40.038826+00:00", "event": "checkpoint_saved", "coordinator": "A", "fencing": false, "next_part": 3, "rows": 60000, "epoch": 1}
+{"time": "2026-12-07T17:20:40.040778+00:00", "event": "pause_ready", "coordinator": "A", "fencing": false, "next_part": 3, "rows": 60000}
+{"time": "2026-12-07T17:21:22.183177+00:00", "event": "checkpoint_rejected", "coordinator": "A", "fencing": false, "error": "BadVersionError", "epoch": 1}
+{"time": "2026-12-07T17:21:27.835816+00:00", "event": "verified", "coordinator": "A", "fencing": false, "summary": {"rows": 229388, "selected": 3713, "with_skills": 2743, "max_skills": 28, "unique_pairs": 11950, "pair_occurrences": 46696}, "all_pairs_equal": true}
+{"time": "2026-12-07T17:21:27.936140+00:00", "event": "published", "coordinator": "A", "fencing": false, "epoch": 1, "result_version": 2, "result": {"coordinator": "A", "epoch": 1, "file": "result-A-e1.csv", "sha256": "bb851f5ba339daf1af09183b0f060263a737137d98227e4b4e72452285d232ff", "summary": {"rows": 229388, "selected": 3713, "with_skills": 2743, "max_skills": 28, "unique_pairs": 11950, "pair_occurrences": 46696}}, "message": "записал результат"}

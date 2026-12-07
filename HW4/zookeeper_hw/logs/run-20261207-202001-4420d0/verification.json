@@ -1,0 +1,297 @@
+{
+  "complete": true,
+  "ensemble": {
+    "initial": {
+      "zk1": "follower",
+      "zk2": "follower",
+      "zk3": "leader"
+    },
+    "stopped_first": "zk3",
+    "after_one": {
+      "zk1": "follower",
+      "zk2": "leader",
+      "zk3": "unreachable"
+    },
+    "write_after_one": {
+      "write_ok": true,
+      "version": 2,
+      "path": "/hw3-quorum-run-20261207-202001-4420d0"
+    },
+    "stopped_second": "zk2",
+    "survivor": "zk1",
+    "after_two": {
+      "zk1": "not-serving",
+      "zk2": "unreachable",
+      "zk3": "unreachable"
+    },
+    "write_after_two": false,
+    "recovered": {
+      "zk1": "follower",
+      "zk2": "leader",
+      "zk3": "follower"
+    },
+    "write_after_recovery": {
+      "write_ok": true,
+      "version": 3,
+      "path": "/hw3-quorum-run-20261207-202001-4420d0"
+    },
+    "ephemeral": {
+      "path": "/hw3-ephemeral-run-20261207-202001-4420d0",
+      "before": {
+        "exists": true,
+        "ephemeral_owner": 72058519915986945
+      },
+      "after": {
+        "exists": false,
+        "ephemeral_owner": 0
+      }
+    }
+  },
+  "experiments": [
+    {
+      "run_id": "run-20261207-202001-4420d0-unfenced",
+      "fencing": false,
+      "pause_seconds": 40.0,
+      "pause_command_seconds": 0.152,
+      "failover_observed_seconds": 9.957,
+      "poll_interval_seconds": 0.15,
+      "first_leader": {
+        "time": "2026-12-07T17:20:38.359373+00:00",
+        "event": "became_leader",
+        "coordinator": "A",
+        "fencing": false,
+        "epoch": 1,
+        "message": "стал лидером"
+      },
+      "second_leader": {
+        "time": "2026-12-07T17:20:51.188960+00:00",
+        "event": "became_leader",
+        "coordinator": "B",
+        "fencing": false,
+        "epoch": 2,
+        "message": "стал лидером"
+      },
+      "restored_checkpoint": {
+        "time": "2026-12-07T17:20:51.204831+00:00",
+        "event": "checkpoint_loaded",
+        "coordinator": "B",
+        "fencing": false,
+        "next_part": 3,
+        "rows": 60000,
+        "message": "продолжил с чекпоинта"
+      },
+      "backup_publication": {
+        "time": "2026-12-07T17:20:58.610621+00:00",
+        "event": "published",
+        "coordinator": "B",
+        "fencing": false,
+        "epoch": 2,
+        "result_version": 1,
+        "result": {
+          "coordinator": "B",
+          "epoch": 2,
+          "file": "result-B-e2.csv",
+          "sha256": "bb851f5ba339daf1af09183b0f060263a737137d98227e4b4e72452285d232ff",
+          "summary": {
+            "rows": 229388,
+            "selected": 3713,
+            "with_skills": 2743,
+            "max_skills": 28,
+            "unique_pairs": 11950,
+            "pair_occurrences": 46696
+          }
+        },
+        "message": "записал результат"
+      },
+      "old_leader_publication": {
+        "time": "2026-12-07T17:21:27.936140+00:00",
+        "event": "published",
+        "coordinator": "A",
+        "fencing": false,
+        "epoch": 1,
+        "result_version": 2,
+        "result": {
+          "coordinator": "A",
+          "epoch": 1,
+          "file": "result-A-e1.csv",
+          "sha256": "bb851f5ba339daf1af09183b0f060263a737137d98227e4b4e72452285d232ff",
+          "summary": {
+            "rows": 229388,
+            "selected": 3713,
+            "with_skills": 2743,
+            "max_skills": 28,
+            "unique_pairs": 11950,
+            "pair_occurrences": 46696
+          }
+        },
+        "message": "записал результат"
+      },
+      "before_resume": {
+        "pointer": {
+          "coordinator": "B",
+          "epoch": 2,
+          "file": "result-B-e2.csv",
+          "sha256": "bb851f5ba339daf1af09183b0f060263a737137d98227e4b4e72452285d232ff",
+          "summary": {
+            "max_skills": 28,
+            "pair_occurrences": 46696,
+            "rows": 229388,
+            "selected": 3713,
+            "unique_pairs": 11950,
+            "with_skills": 2743
+          }
+        },
+        "version": 1,
+        "epoch": 2,
+        "epoch_version": 2
+      },
+      "after_resume": {
+        "pointer": {
+          "coordinator": "A",
+          "epoch": 1,
+          "file": "result-A-e1.csv",
+          "sha256": "bb851f5ba339daf1af09183b0f060263a737137d98227e4b4e72452285d232ff",
+          "summary": {
+            "max_skills": 28,
+            "pair_occurrences": 46696,
+            "rows": 229388,
+            "selected": 3713,
+            "unique_pairs": 11950,
+            "with_skills": 2743
+          }
+        },
+        "version": 2,
+        "epoch": 2,
+        "epoch_version": 2
+      },
+      "summary": {
+        "rows": 229388,
+        "selected": 3713,
+        "with_skills": 2743,
+        "max_skills": 28,
+        "unique_pairs": 11950,
+        "pair_occurrences": 46696
+      },
+      "all_pairs_equal": true,
+      "published_files": [
+        "result-A-e1.csv",
+        "result-B-e2.csv"
+      ]
+    },
+    {
+      "run_id": "run-20261207-202001-4420d0-fenced",
+      "fencing": true,
+      "pause_seconds": 40.0,
+      "pause_command_seconds": 0.18,
+      "failover_observed_seconds": 8.188,
+      "poll_interval_seconds": 0.15,
+      "first_leader": {
+        "time": "2026-12-07T17:21:30.143089+00:00",
+        "event": "became_leader",
+        "coordinator": "A",
+        "fencing": true,
+        "epoch": 1,
+        "message": "стал лидером"
+      },
+      "second_leader": {
+        "time": "2026-12-07T17:21:41.189952+00:00",
+        "event": "became_leader",
+        "coordinator": "B",
+        "fencing": true,
+        "epoch": 2,
+        "message": "стал лидером"
+      },
+      "restored_checkpoint": {
+        "time": "2026-12-07T17:21:41.205132+00:00",
+        "event": "checkpoint_loaded",
+        "coordinator": "B",
+        "fencing": true,
+        "next_part": 3,
+        "rows": 60000,
+        "message": "продолжил с чекпоинта"
+      },
+      "backup_publication": {
+        "time": "2026-12-07T17:21:48.524537+00:00",
+        "event": "published",
+        "coordinator": "B",
+        "fencing": true,
+        "epoch": 2,
+        "result_version": 1,
+        "result": {
+          "coordinator": "B",
+          "epoch": 2,
+          "file": "result-B-e2.csv",
+          "sha256": "bb851f5ba339daf1af09183b0f060263a737137d98227e4b4e72452285d232ff",
+          "summary": {
+            "rows": 229388,
+            "selected": 3713,
+            "with_skills": 2743,
+            "max_skills": 28,
+            "unique_pairs": 11950,
+            "pair_occurrences": 46696
+          }
+        },
+        "message": "записал результат"
+      },
+      "old_leader_publication": {
+        "time": "2026-12-07T17:22:19.867800+00:00",
+        "event": "publication_rejected",
+        "coordinator": "A",
+        "fencing": true,
+        "epoch": 1,
+        "error": "BadVersionError",
+        "message": "запись отклонена: устаревшая эпоха"
+      },
+      "before_resume": {
+        "pointer": {
+          "coordinator": "B",
+          "epoch": 2,
+          "file": "result-B-e2.csv",
+          "sha256": "bb851f5ba339daf1af09183b0f060263a737137d98227e4b4e72452285d232ff",
+          "summary": {
+            "max_skills": 28,
+            "pair_occurrences": 46696,
+            "rows": 229388,
+            "selected": 3713,
+            "unique_pairs": 11950,
+            "with_skills": 2743
+          }
+        },
+        "version": 1,
+        "epoch": 2,
+        "epoch_version": 2
+      },
+      "after_resume": {
+        "pointer": {
+          "coordinator": "B",
+          "epoch": 2,
+          "file": "result-B-e2.csv",
+          "sha256": "bb851f5ba339daf1af09183b0f060263a737137d98227e4b4e72452285d232ff",
+          "summary": {
+            "max_skills": 28,
+            "pair_occurrences": 46696,
+            "rows": 229388,
+            "selected": 3713,
+            "unique_pairs": 11950,
+            "with_skills": 2743
+          }
+        },
+        "version": 1,
+        "epoch": 2,
+        "epoch_version": 2
+      },
+      "summary": {
+        "rows": 229388,
+        "selected": 3713,
+        "with_skills": 2743,
+        "max_skills": 28,
+        "unique_pairs": 11950,
+        "pair_occurrences": 46696
+      },
+      "all_pairs_equal": true,
+      "published_files": [
+        "result-B-e2.csv"
+      ]
+    }
+  ]
+}

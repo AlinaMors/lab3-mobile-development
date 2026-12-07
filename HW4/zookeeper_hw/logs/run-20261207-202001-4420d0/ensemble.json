@@ -1,0 +1,47 @@
+{
+  "initial": {
+    "zk1": "follower",
+    "zk2": "follower",
+    "zk3": "leader"
+  },
+  "stopped_first": "zk3",
+  "after_one": {
+    "zk1": "follower",
+    "zk2": "leader",
+    "zk3": "unreachable"
+  },
+  "write_after_one": {
+    "write_ok": true,
+    "version": 2,
+    "path": "/hw3-quorum-run-20261207-202001-4420d0"
+  },
+  "stopped_second": "zk2",
+  "survivor": "zk1",
+  "after_two": {
+    "zk1": "not-serving",
+    "zk2": "unreachable",
+    "zk3": "unreachable"
+  },
+  "write_after_two": false,
+  "recovered": {
+    "zk1": "follower",
+    "zk2": "leader",
+    "zk3": "follower"
+  },
+  "write_after_recovery": {
+    "write_ok": true,
+    "version": 3,
+    "path": "/hw3-quorum-run-20261207-202001-4420d0"
+  },
+  "ephemeral": {
+    "path": "/hw3-ephemeral-run-20261207-202001-4420d0",
+    "before": {
+      "exists": true,
+      "ephemeral_owner": 72058519915986945
+    },
+    "after": {
+      "exists": false,
+      "ephemeral_owner": 0
+    }
+  }
+}

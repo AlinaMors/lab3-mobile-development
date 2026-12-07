@@ -1,0 +1,10 @@
+{"time": "2026-12-07T17:21:30.121585+00:00", "event": "starting", "coordinator": "A", "fencing": true, "session_timeout_seconds": 10, "parts": 12}
+{"time": "2026-12-07T17:21:30.143089+00:00", "event": "became_leader", "coordinator": "A", "fencing": true, "epoch": 1, "message": "стал лидером"}
+{"time": "2026-12-07T17:21:30.148071+00:00", "event": "checkpoint_loaded", "coordinator": "A", "fencing": true, "next_part": 0, "rows": 0, "message": "начал с нуля"}
+{"time": "2026-12-07T17:21:30.443335+00:00", "event": "checkpoint_saved", "coordinator": "A", "fencing": true, "next_part": 1, "rows": 20000, "epoch": 1}
+{"time": "2026-12-07T17:21:31.174494+00:00", "event": "checkpoint_saved", "coordinator": "A", "fencing": true, "next_part": 2, "rows": 40000, "epoch": 1}
+{"time": "2026-12-07T17:21:31.926536+00:00", "event": "checkpoint_saved", "coordinator": "A", "fencing": true, "next_part": 3, "rows": 60000, "epoch": 1}
+{"time": "2026-12-07T17:21:31.928622+00:00", "event": "pause_ready", "coordinator": "A", "fencing": true, "next_part": 3, "rows": 60000}
+{"time": "2026-12-07T17:22:13.997623+00:00", "event": "checkpoint_rejected", "coordinator": "A", "fencing": true, "error": "BadVersionError", "epoch": 1}
+{"time": "2026-12-07T17:22:19.706772+00:00", "event": "verified", "coordinator": "A", "fencing": true, "summary": {"rows": 229388, "selected": 3713, "with_skills": 2743, "max_skills": 28, "unique_pairs": 11950, "pair_occurrences": 46696}, "all_pairs_equal": true}
+{"time": "2026-12-07T17:22:19.867800+00:00", "event": "publication_rejected", "coordinator": "A", "fencing": true, "epoch": 1, "error": "BadVersionError", "message": "запись отклонена: устаревшая эпоха"}

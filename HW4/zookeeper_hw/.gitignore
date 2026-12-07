@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+*.tmp
+it_vacancies_2024.csv
+logs/**/checkpoints/
+logs/**/continue-a

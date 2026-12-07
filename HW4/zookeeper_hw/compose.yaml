@@ -1,0 +1,82 @@
+name: hw-zookeeper
+
+x-zk-env: &zk-env
+  ZOO_TICK_TIME: '2000'
+  ZOO_INIT_LIMIT: '10'
+  ZOO_SYNC_LIMIT: '5'
+  ZOO_4LW_COMMANDS_WHITELIST: 'srvr,ruok,mntr,stat'
+  ZOO_SERVERS: 'server.1=zk1:2888:3888;2181 server.2=zk2:2888:3888;2181 server.3=zk3:2888:3888;2181'
+  ZOO_CFG_EXTRA: 'minSessionTimeout=4000 maxSessionTimeout=40000'
+
+x-zk: &zk
+  image: zookeeper:3.9.6-jre-17
+  restart: 'no'
+
+x-coord: &coord
+  image: hw-zookeeper-client:local
+  profiles: ['experiment']
+  working_dir: /work
+  volumes:
+    - .:/work
+  restart: 'no'
+
+x-client-env: &client-env
+  ZK_HOSTS: 'zk1:2181,zk2:2181,zk3:2181'
+  PYTHONUNBUFFERED: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+  RUN_ID: '${RUN_ID:-manual}'
+  FENCING: '${FENCING:-0}'
+  PART_DELAY: '0.5'
+
+services:
+  zk1:
+    <<: *zk
+    environment:
+      <<: *zk-env
+      ZOO_MY_ID: '1'
+    ports: ['127.0.0.1:12181:2181']
+    volumes: [zk1-data:/data, zk1-log:/datalog]
+  zk2:
+    <<: *zk
+    environment:
+      <<: *zk-env
+      ZOO_MY_ID: '2'
+    ports: ['127.0.0.1:12182:2181']
+    volumes: [zk2-data:/data, zk2-log:/datalog]
+  zk3:
+    <<: *zk
+    environment:
+      <<: *zk-env
+      ZOO_MY_ID: '3'
+    ports: ['127.0.0.1:12183:2181']
+    volumes: [zk3-data:/data, zk3-log:/datalog]
+  tools:
+    image: hw-zookeeper-client:local
+    build: .
+    working_dir: /work
+    environment:
+      <<: *client-env
+    volumes: [.:/work]
+    command: ['python', '-c', 'import time; time.sleep(86400)']
+  coord-a:
+    <<: *coord
+    environment:
+      <<: *client-env
+      COORDINATOR: 'A'
+      PAUSE_GATE: '1'
+    command: ['python', '-m', 'zk_lab.coordinator']
+  coord-b:
+    <<: *coord
+    environment:
+      <<: *client-env
+      COORDINATOR: 'B'
+      PAUSE_GATE: '0'
+    command: ['python', '-m', 'zk_lab.coordinator']
+
+volumes:
+  zk1-data:
+  zk1-log:
+  zk2-data:
+  zk2-log:
+  zk3-data:
+  zk3-log:
